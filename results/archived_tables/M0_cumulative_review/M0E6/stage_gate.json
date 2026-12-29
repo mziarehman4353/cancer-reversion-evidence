@@ -1,0 +1,15 @@
+{
+  "replay_rows": 3960,
+  "max_errors": {
+    "d0": 3.4924596548080444e-10,
+    "d1": 2.6193447411060333e-10,
+    "score": 6.995792833919268e-14,
+    "replicate_min": 9.788003740851536e-14,
+    "replicate_max": 8.424511088733766e-14
+  },
+  "stress_rows": 5544,
+  "allocation_rows": 7920,
+  "gate": "M0_E6_PARTIAL_VALIDATION_M1_BLOCKED",
+  "pathway_validation": "not performed; curated gene sets absent",
+  "independent_biological_validation": false
+}

@@ -1,0 +1,4 @@
+accession,role,metadata,sha256,approved
+GSE237623,cancer differentiation,PASS,05fad7846149a5fc3c55ebf547b4fb59323d0106f0e9ae30cb90153d7e62fb89,False
+GSE248274,normal differentiation,PASS,26e189c6f6d711d033f1c6a150b2af3c17d8960c067ca5c11e5888e81d4d7d52,False
+GSE261004,mechanistic support,PASS,58218c1115b8464892e17e889dcc0e709b7ba89e8ec75e3ba31dd869bfd084bb,False

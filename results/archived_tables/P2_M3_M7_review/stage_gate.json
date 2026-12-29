@@ -1,0 +1,16 @@
+{
+  "classification": "executed",
+  "representation": "exploratory executed",
+  "response_prediction": "held-out donor same intervention executed",
+  "regulatory_network": "blocked: verified network and independent edge/perturbation evidence required",
+  "foundation_models": "deferred pending training-data and compute qualification",
+  "functional_validation": false,
+  "method_novelty": false,
+  "limitations": [
+    "six donors only",
+    "historically explored cohort, not untouched validation",
+    "no hyperparameter search",
+    "no unseen intervention evaluation",
+    "no causal network inference"
+  ]
+}

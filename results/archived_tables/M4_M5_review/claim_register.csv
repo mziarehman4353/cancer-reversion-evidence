@@ -1,0 +1,7 @@
+claim,status,boundary
+Resistance-associated directional alignment,SUPPORTED_DESCRIPTIVE,20 configurations across four contrasts; incomplete coverage
+Protein changes,SUPPORTED_DESCRIPTIVE,28 replicate-label contrasts; biological pairing unverified
+RNA-protein validation,NOT_EXECUTED,Seurat missing
+Functional reversion,UNSUPPORTED,No qualified functional endpoint
+Original algorithm superiority,UNSUPPORTED,No incremental advantage established
+Historical raw replay,PENDING,This notebook audits M3 derived outputs only

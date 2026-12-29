@@ -1,0 +1,14 @@
+{
+  "gate": "M1G_REVIEW_REQUIRED",
+  "training_authorized": false,
+  "method_authorized": false,
+  "common_genes": 19040,
+  "seed": 2026,
+  "limitations": [
+    "post hoc",
+    "sign shuffle descriptive not biological null",
+    "no functional endpoints",
+    "common-universe selection differs from M1F",
+    "lane provenance unresolved"
+  ]
+}

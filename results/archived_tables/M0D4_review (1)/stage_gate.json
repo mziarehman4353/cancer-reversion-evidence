@@ -1,0 +1,10 @@
+{
+  "gate": "M0_D4_RECOVERY_EXECUTED_REVIEW_REQUIRED",
+  "acquired": 37,
+  "failed": 13,
+  "checksum_matches": 37,
+  "approved_datasets": 0,
+  "training_authorized": false,
+  "linkage_verified": false,
+  "utc": "2026-11-27T14:55:04.246270+00:00"
+}

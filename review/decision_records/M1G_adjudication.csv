@@ -1,0 +1,8 @@
+id,decision,evidence,rationale,alternative,assumption,limitation,verdict,reopening
+269,Accept M1G exported numerical integrity,6/6 manifest; 175/175 AUROC replay,Retain verified summaries,Reject archive,Exported scores are input evidence,No raw replay,PASS,Hash or replay mismatch
+270,Reject size invariant external direction,AUROC ranges vary across sizes,Avoid post hoc optimal selection,Select 200 or 500,Same eight model IDs,Exploratory,ADOPT,Independent cohort
+271,Reject incremental ranking advantage,Both RMS baselines 35/35 AUROC 1,Ceiling prevents demonstrated gain,Develop classifier,Sensitivity not reversion,Small cohort,NO_GO,Independent endpoint
+272,Retain within-study directional evidence,30/30 positive; range 1.601–1.893,Supports protocol response,Claim functional differentiation,Donor grouping as deposited,No unrelated intervention control,ADOPT,Provenance failure
+273,Restrict sign shuffle interpretation,Only exceedance fractions exported,No independent draw replay,Treat fractions as p values,Random signs descriptive,No draw ledger,ADOPT,Full random replay
+274,Authorize prospective independent specificity qualification,Magnitude confounding and absent functional linkage,New evidence rather than tuning same cohort,Further post hoc tuning,Independent data may be unavailable,No qualified new dataset yet,GO,Bounded search fails
+275,Block original method development,No incremental advantage or functional validation,Avoid unsupported novelty,Train model,Empirical pathway remains feasible,Exact published comparators outstanding,NO_GO,Independent validation and novelty

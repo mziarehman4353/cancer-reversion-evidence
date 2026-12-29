@@ -1,0 +1,7 @@
+id,decision,evidence_rationale,alternative,assumptions_limitations,verdict
+D173,Accept derived profile structure,56 profiles; complete rectangular gene grid; transformation replay,Reject entire package,Derived archive only; source bytes absent,Conditional adopt
+D174,Audit full versus shared library denominators,Shared count fractions differ by resource,Use full library only,Neither denominator resolves platform effects,Adopt
+D175,Flag small pseudobulk groups,Five groups below 30 cells,Pool cell types,"30 is pragmatic sensitivity threshold, not biological QC",Adopt
+D176,Use control-only descriptive comparability,Platform and biological context confounded,Fit batch correction,No matched cross-platform specimens,Adopt
+D177,Withhold intervention scoring,Correction and comparability unresolved,Score intervention now,No confirmatory inference,Adopt
+D178,Freeze input archive fingerprint,Exact uploaded bytes,Rely on filenames,Historical source hashes reported only,Adopt

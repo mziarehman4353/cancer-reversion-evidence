@@ -1,0 +1,8 @@
+{
+  "gate": "P2_M14_M16_REVIEW_REQUIRED",
+  "association_stability": true,
+  "screen_model": false,
+  "benein_reproduction": false,
+  "causal_network": false,
+  "reason": "Source schema and intervention mapping require adjudication"
+}

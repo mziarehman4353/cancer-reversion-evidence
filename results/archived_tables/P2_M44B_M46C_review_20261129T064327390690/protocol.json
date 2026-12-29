@@ -1,0 +1,8 @@
+{
+  "gate": "EXTERNAL_REVIEW_REQUIRED",
+  "issues": [],
+  "seed": 2026,
+  "scope": "separate-study target-held-out destination-supervised evaluation; source-only comparators; no CRC efficacy claim",
+  "numpy": "2.4.6",
+  "pandas": "3.1.1"
+}

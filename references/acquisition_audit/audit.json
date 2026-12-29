@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-29",
+  "counts": {
+    "01_master": 801,
+    "02_quality": 103,
+    "03_relevant": 80,
+    "04_manuscript_candidates": 70,
+    "05_essential_core": 44
+  },
+  "unresolved_mandatory": [
+    {
+      "resource": "GSE261004",
+      "doi": "",
+      "resolved": false,
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261004",
+      "pmids": ""
+    },
+    {
+      "resource": "GSE218558",
+      "doi": "",
+      "resolved": false,
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE218558",
+      "pmids": ""
+    },
+    {
+      "resource": "Zenodo 7817521",
+      "doi": "10.5281/zenodo.7817521",
+      "resolved": false,
+      "url": "https://zenodo.org/records/7817521"
+    },
+    {
+      "resource": "Zenodo 10833191",
+      "doi": "10.5281/zenodo.10833191",
+      "resolved": false,
+      "url": "https://zenodo.org/records/10833191"
+    },
+    {
+      "resource": "Zenodo 13350497",
+      "doi": "10.5281/zenodo.13350497",
+      "resolved": false,
+      "url": "https://zenodo.org/records/13350497"
+    },
+    {
+      "resource": "GenePT a simple but effective foundation model for genes and cells built from ChatGPT",
+      "doi": "",
+      "resolved": false,
+      "note": "manual confirmation required; candidates retained"
+    },
+    {
+      "resource": "Reactome pathway knowledgebase 2024",
+      "doi": "",
+      "resolved": false,
+      "note": "manual confirmation required; candidates retained"
+    }
+  ],
+  "api_failures": 3,
+  "status": "SCREENING_ONLY_MANUAL_REVIEW_REQUIRED",
+  "limitations": [
+    "Priority venue is not verified Q1",
+    "Metadata checks cannot guarantee absence of retraction or correction",
+    "Section suggestions are topical, not claim-level verification",
+    "GenePT and Reactome original publication mappings require manual confirmation",
+    "2027 availability requires publisher confirmation",
+    "Dataset inventory must be reconciled with final experiment manifest"
+  ]
+}

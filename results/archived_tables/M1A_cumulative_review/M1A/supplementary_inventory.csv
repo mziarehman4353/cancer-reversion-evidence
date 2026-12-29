@@ -1,0 +1,5 @@
+accession,url,content_verified
+GSE237623,ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE237nnn/GSE237623/suppl/GSE237623_amer-08-2022-hs2-expr.txt.gz,False
+GSE248274,ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE248nnn/GSE248274/suppl/GSE248274_Raw_count_matrix.txt.gz,False
+GSE261004,ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE261nnn/GSE261004/suppl/GSE261004_RAW.tar,False
+GSE261004,ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE261nnn/GSE261004/suppl/GSE261004_RNAseq_organoid.csv.gz,False

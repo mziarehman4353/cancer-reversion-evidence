@@ -1,0 +1,15 @@
+{
+  "historical_archive_fingerprint_rows": 41,
+  "matched_archive_fingerprints": 41,
+  "unique_original_archive_hashes_indexed": 52,
+  "historical_decision_fingerprint_rows": 22,
+  "matched_decision_fingerprints": 22,
+  "notebooks": 33,
+  "original_archives_top_level": 21,
+  "historical_manifest_checks": 264,
+  "historical_bootstrap_comparisons": 54,
+  "final_comparator_summary_replay_rows": 66,
+  "final_comparator_summary_replay_matches": 66,
+  "maximum_absolute_numeric_difference": 5.551115123125783e-17,
+  "scope": "Archived target-metric aggregation; no model refitting or new prediction-to-metric replay"
+}

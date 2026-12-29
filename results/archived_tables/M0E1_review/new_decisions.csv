@@ -1,0 +1,4 @@
+id,decision,evidence,rationale,alternative,assumption,limitation,verdict
+D157,Replay selected molecular sources,M0D6 manifest,Independent byte verification,Trust reported QC,Archived fingerprints identify intended versions,Hashes do not establish biological validity,ADOPT
+D158,Exact identifier overlap only,Different assay platforms,Avoid ambiguous automatic mapping,Strip IDs or map symbols blindly,Source IDs preserved,Namespace adjudication pending,ADOPT
+D159,Block normalization until biological review,Correction and mapping unresolved,Prevent unsupported comparisons,Immediate scoring,Metadata review possible,No pilot results,ADOPT

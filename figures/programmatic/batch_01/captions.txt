@@ -1,0 +1,5 @@
+Figure 1. Integrated multi-phase methodological architecture for computational cancer reversion assessment.
+Figure 2. Reference-dependent transcriptomic normalization assessment. Geometry is schematic, not measured data.
+Figure 3. Differentiation-associated directional specificity and molecular displacement assessment.
+Figure 4. Donor-held-out supervised and unsupervised molecular learning architecture.
+Figure 5. Context-aware reliability-constrained perturbation learning and conservative baseline protection.

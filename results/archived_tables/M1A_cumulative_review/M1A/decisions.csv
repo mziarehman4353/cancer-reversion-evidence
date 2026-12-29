@@ -1,0 +1,3 @@
+id,decision,rationale,alternative,assumption,limitation,verdict
+D239,Preserve original metadata,Prevent label fabrication,Infer labels,None,Manual linkage unresolved,Adopt
+D240,No automatic dataset approval,Endpoint linkage requires review,Approve by accession,None,Metadata only,Adopt

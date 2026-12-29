@@ -1,0 +1,9 @@
+{
+  "gate": "M0_E1_EXECUTED_REVIEW_REQUIRED",
+  "selected": 11,
+  "hash_pass": 11,
+  "issues": 0,
+  "matrix_records": 6,
+  "normalization_authorized": false,
+  "model_training_authorized": false
+}

@@ -1,0 +1,8 @@
+{
+  "gate": "M2B_ACQUISITION_REVIEW_REQUIRED_C_D_BLOCKED",
+  "training_authorized": false,
+  "method_authorized": false,
+  "qualified_new_datasets": 0,
+  "acquired": 8,
+  "issues": 5
+}

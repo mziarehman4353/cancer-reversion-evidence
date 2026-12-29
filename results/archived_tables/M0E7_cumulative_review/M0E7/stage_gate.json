@@ -1,0 +1,12 @@
+{
+  "gate": "M0_E7_REVIEW_REQUIRED_M1_BLOCKED",
+  "input_sha256": "f6cf66773ecfc14cf0f03509fc9c334e772fe2435e625a0077a7559479ad2850",
+  "source_url": "https://reactome.org/download/94/ReactomePathways.gmt.zip",
+  "source_sha256": "5d1d7a6c316359035c6b8398dba11a91ec12219cbb26232f16539e118b791b0b",
+  "rows": 1848,
+  "issues": [],
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "independent_biological_validation": false
+}

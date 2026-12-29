@@ -1,0 +1,10 @@
+{
+  "scope": "External K562 method feasibility, not CRC reversion",
+  "seed": 2026,
+  "execution_revision": "P2_M29_M31_SEQUENTIAL_SPARSE_R1",
+  "target_selection": "First 300 alphabetically among exact labels with >=50 cells",
+  "normalization": "log1p(CP10000)",
+  "elapsed_seconds": 166.96560502052307,
+  "gate": "REVIEW_REQUIRED",
+  "issues": []
+}

@@ -1,0 +1,9 @@
+{
+  "gate": "DEVELOPMENT_REVIEW_REQUIRED",
+  "issues": [],
+  "scope": "static GenePT ada embeddings, K562 development; not independent or CRC validation",
+  "seed": 2026,
+  "coverage_gate": 0.9,
+  "pca_dimensions": 30,
+  "ridge_alpha": 100
+}

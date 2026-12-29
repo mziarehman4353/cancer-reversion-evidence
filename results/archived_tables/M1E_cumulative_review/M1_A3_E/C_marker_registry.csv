@@ -1,0 +1,17 @@
+panel,gene,provenance
+enterocyte,KLF4,predefined exploratory marker; not independently curated
+enterocyte,KRT20,predefined exploratory marker; not independently curated
+enterocyte,CA1,predefined exploratory marker; not independently curated
+enterocyte,FABP2,predefined exploratory marker; not independently curated
+goblet,TFF2,predefined exploratory marker; not independently curated
+goblet,TFF3,predefined exploratory marker; not independently curated
+goblet,AGR2,predefined exploratory marker; not independently curated
+stem,LGR5,predefined exploratory marker; not independently curated
+stem,OLFM4,predefined exploratory marker; not independently curated
+stem,ASCL2,predefined exploratory marker; not independently curated
+proliferation,MKI67,predefined exploratory marker; not independently curated
+proliferation,PCNA,predefined exploratory marker; not independently curated
+proliferation,TOP2A,predefined exploratory marker; not independently curated
+stress,ATF3,predefined exploratory marker; not independently curated
+stress,DDIT3,predefined exploratory marker; not independently curated
+stress,HSPA5,predefined exploratory marker; not independently curated

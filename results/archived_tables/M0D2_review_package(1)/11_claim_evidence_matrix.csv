@@ -1,0 +1,5 @@
+claim,status,required
+molecular normalization,NOT_AUTHORIZED,validated reference and observed expression
+functional alignment,NOT_AUTHORIZED,matched independent measured endpoints
+external generalization,NOT_AUTHORIZED,independent compatible cohort
+durable reversion,NOT_AUTHORIZED,longitudinal functional and lineage evidence

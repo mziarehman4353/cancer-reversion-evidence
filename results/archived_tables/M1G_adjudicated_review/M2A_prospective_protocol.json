@@ -1,0 +1,44 @@
+{
+  "gate": "M1G_AUDITED_M2A_INDEPENDENT_QUALIFICATION_AUTHORIZED_METHOD_BLOCKED",
+  "training_authorized": false,
+  "method_authorized": false,
+  "next_stage": "M2-A",
+  "qualification": {
+    "required": [
+      "independent study team and specimens",
+      "CRC intervention and control expression",
+      "verified biological unit and treatment timing",
+      "orthogonal differentiation endpoint or explicitly cytotoxic comparator",
+      "sample or condition linkage",
+      "source provenance and fingerprints"
+    ],
+    "termination": "At most 20 candidate studies or two targeted search rounds; if no qualified endpoint, close functional pathway and retain empirical molecular study."
+  },
+  "analysis_lock": {
+    "signature_sizes": [
+      25,
+      50,
+      100,
+      200,
+      500
+    ],
+    "primary_size": 100,
+    "primary_size_rationale": "historical M1E default, not independently optimized",
+    "comparators": [
+      "signed",
+      "panel RMS",
+      "global RMS",
+      "panel-normalized direction",
+      "global-normalized direction"
+    ],
+    "no_tuning_on_validation": true,
+    "zero_denominator": "undefined; report exclusions",
+    "unit": "verified donor or model, not sequencing lane"
+  },
+  "limitations": [
+    "no new dataset acquired",
+    "no independent raw expression replay",
+    "historical ledger incomplete",
+    "no exact BENEIN or TReD reproduction"
+  ]
+}

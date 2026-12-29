@@ -1,0 +1,14 @@
+{
+  "gate": "M1_A3_E_EXPLORATORY_REVIEW_REQUIRED",
+  "training_authorized": false,
+  "method_authorized": false,
+  "published_reproduction": false,
+  "functional_validation": false,
+  "input_sha256": "78df8b081e43e9d8fa4b35d54084a8e8efd936c3ab93204f7646a3863eabeaaf",
+  "replay_count": 660,
+  "environment": {
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  }
+}

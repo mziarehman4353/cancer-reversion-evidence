@@ -1,0 +1,9 @@
+{
+  "gate": "M1A2_EXPRESSION_REVIEW_REQUIRED",
+  "approved_datasets": 0,
+  "scoring_authorized": false,
+  "training_authorized": false,
+  "input_sha256": "c155742d77edb259165ac51315d4becb18f818653d129f9e66a95ff6cb3bd7b7",
+  "utc": "2026-11-27T16:13:24.668113+00:00",
+  "acquired": 3
+}

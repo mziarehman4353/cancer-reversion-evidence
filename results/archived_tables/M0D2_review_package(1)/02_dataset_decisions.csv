@@ -1,0 +1,8 @@
+dataset,role,decision,rationale,alternative,assumption,limitation,reopen
+D01,direct molecular response,SHORTLIST_ONLY,candidate role from M0-D1; verify actual evidence,exclude or restrict role,source and endpoints match,not adjudicated,file and source review
+D02,normal/tumor reference,SHORTLIST_ONLY,candidate role from M0-D1; verify actual evidence,exclude or restrict role,source and endpoints match,not adjudicated,file and source review
+D03,baseline phenotype linkage,SHORTLIST_ONLY,candidate role from M0-D1; verify actual evidence,exclude or restrict role,source and endpoints match,not adjudicated,file and source review
+D04,specificity controls,SHORTLIST_ONLY,candidate role from M0-D1; verify actual evidence,exclude or restrict role,source and endpoints match,not adjudicated,file and source review
+D05,external pharmacogenomics,SHORTLIST_ONLY,candidate role from M0-D1; verify actual evidence,exclude or restrict role,source and endpoints match,not adjudicated,file and source review
+D06,supporting multiomics,SHORTLIST_ONLY,candidate role from M0-D1; verify actual evidence,exclude or restrict role,source and endpoints match,not adjudicated,file and source review
+D07,chemotherapy molecular control,SHORTLIST_ONLY,candidate role from M0-D1; verify actual evidence,exclude or restrict role,source and endpoints match,not adjudicated,file and source review

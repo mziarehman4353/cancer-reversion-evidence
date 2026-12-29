@@ -1,0 +1,6 @@
+resource,name,url,size,checksum
+Zenodo6400082,Sell2023_data_availability.zip,https://zenodo.org/api/records/7817521/files/Sell2023_data_availability.zip/content,673921513.0,md5:874fd86a6ce05243bcae7061c49684f0
+GSE218558,GSE218558_gene_fpkm_matrix_DR_P1_vs_P1.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE218nnn/GSE218558/suppl/GSE218558_gene_fpkm_matrix_DR_P1_vs_P1.csv.gz,,
+GSE218558,GSE218558_gene_tpm_matrix_8samples.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE218nnn/GSE218558/suppl/GSE218558_gene_tpm_matrix_8samples.csv.gz,,
+GSE218558,GSE218558_gene_tpm_matrix_DR_P7_vs_P7.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE218nnn/GSE218558/suppl/GSE218558_gene_tpm_matrix_DR_P7_vs_P7.csv.gz,,
+GSE299427,GSE299427_RAW.tar,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE299nnn/GSE299427/suppl/GSE299427_RAW.tar,,

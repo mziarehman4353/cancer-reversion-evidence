@@ -1,0 +1,6 @@
+id,decision,evidence,rationale,alternative,assumption,limitation,verdict,reopen
+D313,Accept compact archive,17/17 manifest checks,Preserve verified derived records,Raw replay,Manifest covers payload,H5 omitted,PASS,Hash mismatch
+D314,Accept session reuse,12 located paths; 10 included inputs,Avoid transfers,Repeated upload,Runtime persists,H5 hashes reported only,ADOPT,Missing file
+D315,Retain descriptive protein contrasts,28 replayed rows; max error 3.55e-15,Arithmetic reproducible,Infer biological pairing,Rep labels as deposited,Pairing not verified,ADOPT,Source mapping change
+D316,Close orthogonal branch as not executed,Seurat missing; zero RNA scores,Bounded repair exhausted; no negative biological inference,Install Seurat and retry,Prior stopping rule,Potential evidence unrealized,BLOCK,Explicit new scope
+D317,Proceed to empirical evidence lock,20 resistance scores; no strict coverage,No manufactured method novelty,Train model,Existing evidence sufficient for audit,Historical raw replay incomplete,GO,Contradictory evidence

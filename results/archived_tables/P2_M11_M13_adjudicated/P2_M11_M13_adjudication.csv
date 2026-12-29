@@ -1,0 +1,6 @@
+id,decision,evidence_limitation,verdict,alternative,assumption,reopen
+333,Accept compact archive,12 hashes and 21 RMSE replay,GO,Defer or use descriptive baseline,Source labels and units require verification,New verified evidence or failed checks
+334,Retain association models,Both beat mean in seven patients; contemporaneous inputs,ADOPT,Defer or use descriptive baseline,Source labels and units require verification,New verified evidence or failed checks
+335,Retain conditional challenge,Shared control and repeated folds; no causal inference,ADOPT,Defer or use descriptive baseline,Source labels and units require verification,New verified evidence or failed checks
+336,Qualify screen spreadsheets,Three listed files; no cell-level assignment verified,GO,Defer or use descriptive baseline,Source labels and units require verification,New verified evidence or failed checks
+337,Test network stability and BENEIN conditional transfer,Associations not causal; independent source mapping required,GO,Defer or use descriptive baseline,Source labels and units require verification,New verified evidence or failed checks

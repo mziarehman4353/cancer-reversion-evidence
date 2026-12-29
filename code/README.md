@@ -1,0 +1,3 @@
+# Historical computational workflows
+
+Notebooks are organized by phase. They are the actual retained notebooks, not reconstructed end-to-end workflows. Use the fixed M20–M22 notebook instead of the superseded version. Original Colab paths, dependency installation, dataset download and upload logic are preserved; adapt paths to your runtime or stage the needed archives from evidence/original_archives. Inspect each notebook before executing. Retraining and upstream raw-data acquisition are not validated by the final audit. Several inputs require external download. Figure scripts live beside their original figure data; some expect original evidence archives relative to their working directory. The package integrity script below needs only Python 3 standard library.

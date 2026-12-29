@@ -1,0 +1,6 @@
+id,decision,evidence,verdict,limitation
+D368,Accept manifest and matched coverage replay,4/4 hashes; 16/16 replay,PASS,New model gene-level predictions absent
+D369,Close conventional model expansion on existing targets,Five new models fail to beat mean,ADOPT,Development only
+D370,Preserve coverage discrepancy,75% historical 0.0967601653 vs matched 0.096632,REVIEW,Tie ordering requires reconciliation
+D371,Require verified pretrained checkpoint and mapping,Foundation branch blocked,GO_CONDITIONAL,No pretrained result yet
+D372,Freeze development benchmark and require independent dataset,Same 300 targets reused,GO,No confirmatory superiority

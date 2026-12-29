@@ -1,0 +1,15 @@
+accession,resource,scope,role,url
+GSE327208,BENEIN CRC bulk profiles,"CACO2, HCT116, HT29; combined MYB/HDAC2/FOXA2 intervention",Reference comparisons; cross-cell-line transfer,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE327208
+GSE125970,Normal intestinal single-cell reference,42 aggregated profiles; aggregation is not independent biological replication,Heterogeneous reference proximity,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125970
+GSE283167,REVERT organoid references,Two whole-organoid molecular profiles,Reference sensitivity only,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283167
+GSE248274,Healthy colon organoid differentiation,"Six donors, three conditions, 18 profiles",Donor-held-out signatures and modeling,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE248274
+GSE237623,CRC organoid sensitivity,Eight cancer organoid IDs; sensitivity metadata,Descriptive directionality,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237623
+GSE261004,CRC-associated expression / regulatory context,Seven patient groups; candidate regulators,"Associational regression, not causal edges",https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261004
+GSE218558,Organoid drug-resistance expression,Four 5-FU and cisplatin contrasts; native units kept separate,Available-gene sensitivity; strict coverage blocked,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE218558
+GSE236257,CRISPR reporter screening,542 guides; 97 target/control labels; four reporter contrasts,Conditional reporter prediction,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE236257
+GSE264667,HepG2 single-cell perturbation,"98 matched targets, 440 output genes in final evaluation",Separate-study destination-supervised evaluation,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264667
+GSE299427,Additional source qualification,Metadata and eligibility in Phase I archive,"Consult archived gate, not an assumed analyzed cohort",https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299427
+Zenodo 7041849,scPerturb K562 essential CRISPRi,310385 cells × 8563 genes in loaded source; 300 selected targets; 500 output genes,Large-scale perturbation feasibility,https://zenodo.org/records/7041849/files/ReplogleWeissman2022_K562_essential.h5ad
+Zenodo 13350497,scPerturb RPE1 and HepG2 matrices,RPE1 193 matched targets in development; HepG2 98 matched targets in external study,Same-study transfer and separate-study destination-supervised benchmark,https://zenodo.org/records/13350497
+Zenodo 10833191,GenePT static embeddings,1536-dimensional embeddings; matched by gene identifier,Static semantic representation; CC BY 4.0 recorded in provenance,https://zenodo.org/records/10833191
+Zenodo 7817521,Sell et al. orthogonal data,Author-processed protein summaries; unavailable RNA demultiplexing branch,Descriptive cross-modal check,https://zenodo.org/records/7817521

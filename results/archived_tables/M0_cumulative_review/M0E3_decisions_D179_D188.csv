@@ -1,0 +1,11 @@
+id,decision,evidence,rationale,alternative,assumption,limitation,verdict
+179,Accept archived output completeness,22150 distance rows; 190 PCA rows; no missing/negative/duplicate distance keys,Structural completeness,Reject incomplete outputs,Archived outputs reflect execution,No raw numerical replay,Conditional PASS
+180,Recognize resource separation,All five full/all median bulk distances ordered bulk < organoid < intestinal,Avoid attributing biology to batch,Automatic correction,Resource labels correct,Platform and biology confounded,Adopt
+181,Denominator sensitivity secondary,Distance rank correlations >=0.998758,Limited rank sensitivity,Primary novelty,Same profile universe,Absolute magnitudes differ,Adopt
+182,Retain Spearman baseline,Exact denominator invariance,Monotonic rank preservation,Claim novelty,Positive scaling,Not biological validation,Adopt
+183,Small group policy descriptive,9900 matched distances identical,Pairwise distances unaffected by other profiles,Claim improved distance accuracy,Same transformations,PCA changes,Adopt
+184,Reject assumed cross-platform comparability,Nonoverlapping PC1 ranges in four configurations,Strong resource separation,Assume logCPM sufficient,PCA descriptive,No matched specimens,Adopt
+185,Do not remove PC1 automatically,PC1 explains 39.92–48.58%,Avoid removing biology,Automatic residualization,Confounding unresolved,Cannot identify technical component,Adopt
+186,Assess normal/tumor specificity as descriptive control,Archived organoid distance contrasts,Test directional consistency,Treat as independent validation,One organoid pair,No independent patient replication,Adopt
+187,Block confirmatory normalization and training,Correction unresolved; cross-platform confounding,Avoid unsupported biological claims,Proceed to training,Current scope,No independent validation,No-go
+188,Require bounded novelty and correction review,Conventional sensitivity and distance analysis insufficient,Avoid incremental method claims,More unbounded acquisition,Path B provisional,Novelty not established,Conditional go for review

@@ -1,0 +1,8 @@
+{
+  "input_sha256": "0c0847665e15759ee939ff19ad31acf6a6be577aeb6493c0b9350873cd9d1975",
+  "seed": 2026,
+  "scope": "development ablation only; independent study blocked pending qualification",
+  "independent_validation": "NOT_EXECUTED",
+  "gate": "REVIEW_REQUIRED",
+  "issues": []
+}

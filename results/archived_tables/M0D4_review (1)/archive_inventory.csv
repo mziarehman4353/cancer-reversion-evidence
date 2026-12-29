@@ -1,0 +1,3 @@
+dataset,path,member,bytes,kind
+D02,evidence/D02/GSE283167_RAW.tar,GSM8657092_141N_filtered_feature_bc_matrix.h5,54356869,tar member
+D02,evidence/D02/GSE283167_RAW.tar,GSM8657093_141T_filtered_feature_bc_matrix.h5,50006080,tar member

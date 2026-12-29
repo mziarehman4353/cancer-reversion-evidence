@@ -1,0 +1,4 @@
+id,decision,rationale,limitation,verdict
+D223,Fixed curated release,Prevent moving definitions,Names and roles require review,Adopt
+D224,Expression-matched random sets,Control baseline abundance,Not biological null,Adopt
+D225,Keep M1 blocked,No independent functional validation,Pathway scores descriptive,No-go

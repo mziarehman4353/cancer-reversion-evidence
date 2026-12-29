@@ -1,0 +1,18 @@
+{
+  "M4_M5_review.zip": {
+    "bytes": 4373,
+    "sha256": "590e01ec235a5f50f9749e50e8b45b1a28772c5e21d7540643a3503f1246f514"
+  },
+  "M3_empirical_review.zip": {
+    "bytes": 17662,
+    "sha256": "d19f72cc3b72d8dd599cce34aa4c3a6624bf8142e2b0b33c9422c49add4bade6"
+  },
+  "M5_final_decisions.csv": {
+    "bytes": 942,
+    "sha256": "809ae644b8db26524d85cabaaab893b68a85228996a2aeecc8f55b88fdc80daf"
+  },
+  "independent_audit.json": {
+    "bytes": 1161,
+    "sha256": "5876778b3bc66025af7aca00f6e02f69d2ff8bbf2c2c77b6ea65a888a47488ba"
+  }
+}

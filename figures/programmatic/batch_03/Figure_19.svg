@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="489.6pt" viewBox="0 0 648 489.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T07:36:35.918241</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 489.6 
+L 648 489.6 
+L 648 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 98.577 145.46016 
+L 565.623 145.46016 
+Q 568.134 145.46016 568.134 143.5752 
+L 568.134 98.33616 
+Q 568.134 96.4512 565.623 96.4512 
+L 98.577 96.4512 
+Q 96.066 96.4512 96.066 98.33616 
+L 96.066 143.5752 
+Q 96.066 145.46016 98.577 145.46016 
+z
+" clip-path="url(#p213c348086)" style="fill: #24476b; fill-opacity: 0.070588; stroke: #24476b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 98.577 203.139936 
+L 565.623 203.139936 
+Q 568.134 203.139936 568.134 201.254976 
+L 568.134 156.015936 
+Q 568.134 154.130976 565.623 154.130976 
+L 98.577 154.130976 
+Q 96.066 154.130976 96.066 156.015936 
+L 96.066 201.254976 
+Q 96.066 203.139936 98.577 203.139936 
+z
+" clip-path="url(#p213c348086)" style="fill: #168d83; fill-opacity: 0.070588; stroke: #168d83; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 98.577 260.819712 
+L 565.623 260.819712 
+Q 568.134 260.819712 568.134 258.934752 
+L 568.134 213.695712 
+Q 568.134 211.810752 565.623 211.810752 
+L 98.577 211.810752 
+Q 96.066 211.810752 96.066 213.695712 
+L 96.066 258.934752 
+Q 96.066 260.819712 98.577 260.819712 
+z
+" clip-path="url(#p213c348086)" style="fill: #7563a8; fill-opacity: 0.070588; stroke: #7563a8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 98.577 318.499488 
+L 565.623 318.499488 
+Q 568.134 318.499488 568.134 316.614528 
+L 568.134 271.375488 
+Q 568.134 269.490528 565.623 269.490528 
+L 98.577 269.490528 
+Q 96.066 269.490528 96.066 271.375488 
+L 96.066 316.614528 
+Q 96.066 318.499488 98.577 318.499488 
+z
+" clip-path="url(#p213c348086)" style="fill: #d29a42; fill-opacity: 0.070588; stroke: #d29a42; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 98.577 376.179264 
+L 565.623 376.179264 
+Q 568.134 376.179264 568.134 374.294304 
+L 568.134 329.055264 
+Q 568.134 327.170304 565.623 327.170304 
+L 98.577 327.170304 
+Q 96.066 327.170304 96.066 329.055264 
+L 96.066 374.294304 
+Q 96.066 376.179264 98.577 376.179264 
+z
+" clip-path="url(#p213c348086)" style="fill: #c65d4b; fill-opacity: 0.070588; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #c65d4b; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #24476b" x="96.066" y="71.94672" transform="rotate(-0 96.066 71.94672)">Evidence-qualified computational cancer reversion</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #718096" x="96.066" y="90.79632" transform="rotate(-0 96.066 90.79632)">Distinct evidentiary responsibilities — not interchangeable endpoints</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #24476b" x="113.643" y="126.198493" transform="rotate(-0 113.643 126.198493)">01</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #24476b" x="151.308" y="111.53088" transform="rotate(-0 151.308 111.53088)">Molecular comparability</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="151.308" y="125.479584" transform="rotate(-0 151.308 125.479584)">Reference sensitivity across CRC backgrounds</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #718096" x="151.308" y="137.543328" transform="rotate(-0 151.308 137.543328)">Reference proximity ≠ physiological restoration</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 332.1 147.084465 
+Q 332.1 149.608203 332.1 151.013908 
+" style="fill: none; stroke: #718096; stroke-linecap: round"/>
+    <path d="M 333.9 147.413908 
+L 332.1 151.013908 
+L 330.3 147.413908 
+" style="fill: none; stroke: #718096; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #168d83" x="113.643" y="183.878269" transform="rotate(-0 113.643 183.878269)">02</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #168d83" x="151.308" y="169.210656" transform="rotate(-0 151.308 169.210656)">Directional specificity</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="151.308" y="183.15936" transform="rotate(-0 151.308 183.15936)">Generic displacement matches signed discrimination</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #718096" x="151.308" y="195.223104" transform="rotate(-0 151.308 195.223104)">Discrimination ≠ biological specificity</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 332.1 204.764241 
+Q 332.1 207.287979 332.1 208.693684 
+" style="fill: none; stroke: #718096; stroke-linecap: round"/>
+    <path d="M 333.9 205.093684 
+L 332.1 208.693684 
+L 330.3 205.093684 
+" style="fill: none; stroke: #718096; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7563a8" x="113.643" y="241.558045" transform="rotate(-0 113.643 241.558045)">03</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7563a8" x="151.308" y="226.890432" transform="rotate(-0 151.308 226.890432)">Computational predictability</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="151.308" y="240.839136" transform="rotate(-0 151.308 240.839136)">Held-out prediction and associational networks</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #718096" x="151.308" y="252.90288" transform="rotate(-0 151.308 252.90288)">Prediction ≠ causal regulation</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 332.1 262.444017 
+Q 332.1 264.967755 332.1 266.37346 
+" style="fill: none; stroke: #718096; stroke-linecap: round"/>
+    <path d="M 333.9 262.77346 
+L 332.1 266.37346 
+L 330.3 262.77346 
+" style="fill: none; stroke: #718096; stroke-linecap: round"/>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #d29a42" x="113.643" y="299.23782" transform="rotate(-0 113.643 299.23782)">04</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #d29a42" x="151.308" y="284.570208" transform="rotate(-0 151.308 284.570208)">Cross-context reliability</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="151.308" y="298.518912" transform="rotate(-0 151.308 298.518912)">Negative transfer; accuracy–reliability trade-off</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #718096" x="151.308" y="310.582656" transform="rotate(-0 151.308 310.582656)">Fallback ≠ guaranteed improvement</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c65d4b" x="113.643" y="356.917597" transform="rotate(-0 113.643 356.917597)">05</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c65d4b" x="151.308" y="342.249984" transform="rotate(-0 151.308 342.249984)">Functional substantiation</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="151.308" y="356.198688" transform="rotate(-0 151.308 356.198688)">Matched longitudinal functional endpoints required</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #718096" x="151.308" y="368.262432" transform="rotate(-0 151.308 368.262432)">Not established in this investigation</text>
+   </g>
+   <g id="text_23">
+    <g id="patch_10">
+     <path d="M 247.975 326.687142 
+L 416.225 326.687142 
+L 416.225 314.944642 
+L 247.975 314.944642 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c65d4b" x="332.1" y="323.023392" transform="rotate(-0 332.1 323.023392)">BIOLOGICAL VALIDATION BOUNDARY</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #718096" x="98.577" y="428.20416" transform="rotate(-0 98.577 428.20416)">Interpretive synthesis of the locked evidence; not a validated clinical decision system.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p213c348086">
+   <rect x="81" y="58.752" width="502.2" height="376.992"/>
+  </clipPath>
+ </defs>
+</svg>

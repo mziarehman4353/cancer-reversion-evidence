@@ -1,0 +1,6 @@
+id,decision,evidence_limit,verdict
+D385,Accept M38–40 archive,7/7 hashes; 2316 RMSE replay,PASS
+D386,Retain asymmetric transfer,172/193 reverse semantic worse than zero,ADOPT
+D387,Preserve paired audit,10000 draws; conditional unadjusted,ADOPT
+D388,Develop destination-supervised gate,Nested target folds; compare destination-only and equal fusion,GO
+D389,Block novelty and efficacy claims,Same study and reused targets; independent validation pending,BLOCK

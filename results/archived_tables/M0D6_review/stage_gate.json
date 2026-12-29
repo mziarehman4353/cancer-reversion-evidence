@@ -1,0 +1,10 @@
+{
+  "gate": "M0_D6_EXECUTED_ADJUDICATION_REQUIRED",
+  "utc": "2026-11-27T15:06:22.727073+00:00",
+  "acquired": 39,
+  "worksheets": 60,
+  "verified_links": 0,
+  "approved_datasets": 0,
+  "training_authorized": false,
+  "network_bytes": 46078137
+}

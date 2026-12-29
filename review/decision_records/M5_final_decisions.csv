@@ -1,0 +1,5 @@
+id,decision,evidence,rationale,alternative,assumption,limitation,verdict,reopen
+D318,Accept M4–M5 archive,6/6 manifest entries match,Preserve verified payload,Reject archive,SHA256 integrity,Not raw replay,PASS,Hash mismatch
+D319,Accept derived replay,17/17 historical fingerprints; range and protein summary replay within 1e-12,Independent cross-archive consistency,Repeat raw analysis,M3 derived records are inputs,No raw-data replay,PASS,Contradictory source evidence
+D320,Lock bounded empirical claims,Four resistance contrasts and ten protein summaries; no RNA linkage,Avoid overclaiming,Expand experiments,Existing stopping rule,No functional endpoints,ADOPT,Explicit scope change
+D321,Authorize manuscript preparation,Derived evidence consistent; method and functional gates false,Empirical contribution only,Invent new method,Earlier evidence remains bounded,Legacy ledger and raw replay incomplete,GO,Material evidence discrepancy

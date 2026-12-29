@@ -1,0 +1,6 @@
+{
+  "gate": "CROSS_CONTEXT_REVIEW_REQUIRED",
+  "issues": [],
+  "seed": 2026,
+  "scope": "same-study cross-context; exact shared targets and outputs; development K562; no CRC or independent-study claim"
+}

@@ -1,0 +1,7 @@
+id,decision,verdict,limitation
+253,Accept archive integrity,PASS,not full replay
+254,Quarantine extreme relative score magnitudes,adopt,small panels unstable
+255,Bounded score comparator,adopt,not novel
+256,Signature size and donor sensitivity,exploratory,post hoc
+257,Compare generic displacement,exploratory,not functional endpoint
+258,Withhold method authorization,NO-GO,independent calibration absent

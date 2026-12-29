@@ -1,0 +1,9 @@
+{
+  "gate": "M2_FINAL_REVIEW_REQUIRED",
+  "strict_chemotherapy_scores": 0,
+  "available_gene_scores": 20,
+  "orthogonal_contrasts_present": false,
+  "functional_validation_authorized": false,
+  "method_authorized": false,
+  "training_authorized": false
+}

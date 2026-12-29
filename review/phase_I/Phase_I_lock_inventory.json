@@ -1,0 +1,295 @@
+{
+  "scope": "Phase I bounded empirical lock",
+  "files": [
+    {
+      "name": "M0D2_Biological_Evidence_Audit.ipynb",
+      "bytes": 16361,
+      "sha256": "153308d65d7c0c2091e4ee95e72c4d238420cfadd7a2e644fb8fba8ec62bd718"
+    },
+    {
+      "name": "M0D2_review_package(1).zip",
+      "bytes": 36799,
+      "sha256": "87a6fc82f2cd4ec3f0a5df45b89ddd8c27c95b77449c7ec3e59b169ec548419c"
+    },
+    {
+      "name": "M0D2_review_package.zip",
+      "bytes": 36799,
+      "sha256": "87a6fc82f2cd4ec3f0a5df45b89ddd8c27c95b77449c7ec3e59b169ec548419c"
+    },
+    {
+      "name": "M0D4_Acquisition_Recovery.ipynb",
+      "bytes": 23947,
+      "sha256": "8ef62917a69e36e8b19de2d8adef5b899719464dae8b04b3cb8868eb382434bf"
+    },
+    {
+      "name": "M0D4_review (1).zip",
+      "bytes": 11880,
+      "sha256": "8dde2d6f383c092326d4ac1a4e96ea6c18a0a88622ba47708f0ed4f8984145fe"
+    },
+    {
+      "name": "M0D6_Targeted_Evidence_Closure.ipynb",
+      "bytes": 42326,
+      "sha256": "97f82ae23aca9161144c00e38df54b8c9ddaf0f1e660231a075fba2707c34e6d"
+    },
+    {
+      "name": "M0D6_review.zip",
+      "bytes": 75274,
+      "sha256": "83febc18c2796d7bdb70bc80536debe6b26c0bbee92978a97b28af565c54ab53"
+    },
+    {
+      "name": "M0E1_Source_Integrity_Audit.ipynb",
+      "bytes": 16671,
+      "sha256": "64116325467b90d6d57177c5e0bc3cc884df191e8889bb4d5e5b0893e439ea15"
+    },
+    {
+      "name": "M0E1_review.zip",
+      "bytes": 1022828,
+      "sha256": "6cc4d34e854145b676f2f203bdf10bf8776df9d8eda8f10a2369cb88a9db82d3"
+    },
+    {
+      "name": "M0E2_Reference_Construction.ipynb",
+      "bytes": 158104,
+      "sha256": "95ce7196c7db1e94054a86cfd859731a81aeaea2074358e51c90483a059f1789"
+    },
+    {
+      "name": "M0E2_decisions_D173_D178.csv",
+      "bytes": 977,
+      "sha256": "01854b1e84be7d48be8d6d271b98e5f8ba218f4f59481f03046c6776ea9f3760"
+    },
+    {
+      "name": "M0E2_review.zip",
+      "bytes": 7475396,
+      "sha256": "4faee8c99c5e645a8ad884be5d0d5e711de4d49eadbd127637047ae719016518"
+    },
+    {
+      "name": "M0E3_Comparability_Pilot.ipynb",
+      "bytes": 4172,
+      "sha256": "196d49778343905f8f3ec37f58ba0256f5cf21c26cd25bd9cc46763cb464f278"
+    },
+    {
+      "name": "M0E3_decisions_D179_D188.csv",
+      "bytes": 2082,
+      "sha256": "fbc8cf03ee50debc166587f71c3173fbeeaddf1ebc5ac53dfaf49da990f68c13"
+    },
+    {
+      "name": "M0E3_review.zip",
+      "bytes": 342612,
+      "sha256": "feec407331fbb74de3c08cc418148d57c426ed4bd3979313c582b902479f83ea"
+    },
+    {
+      "name": "M0E5_decisions_D206_D214.csv",
+      "bytes": 1857,
+      "sha256": "b48e275fff01161b1be5f34a44253f443ba696e760afd9c74d05c5996724fdf9"
+    },
+    {
+      "name": "M0E5_evidence.zip",
+      "bytes": 263812,
+      "sha256": "2282f607642fe8a8428e922421c5785435790ad6c0c8d8ebcce586046889199c"
+    },
+    {
+      "name": "M0E7_Biological_Specificity.ipynb",
+      "bytes": 7194,
+      "sha256": "b680c6c5c69598c35d54bf5d6192df33f2007f752607dcea0af2095334f3b545"
+    },
+    {
+      "name": "M0E7_cumulative_review.zip",
+      "bytes": 10149526,
+      "sha256": "4b8405f38eeaca98c2f9a31fe38112f1cd37f967108cf4afac78017f9134fc7b"
+    },
+    {
+      "name": "M0_cumulative_full_available.zip",
+      "bytes": 9835843,
+      "sha256": "22ce29d346e001bbd2d8ef05fbd8314a315871fcf5a08b4d6dc0d78118cba91b"
+    },
+    {
+      "name": "M0_cumulative_review.zip",
+      "bytes": 9790643,
+      "sha256": "f6cf66773ecfc14cf0f03509fc9c334e772fe2435e625a0077a7559479ad2850"
+    },
+    {
+      "name": "M0_final_review.zip",
+      "bytes": 10209108,
+      "sha256": "3ba08b3596bcd063db7d4aa5d23649e6d23d5ae9378142da317a095b14d3dfca"
+    },
+    {
+      "name": "M1A2_Expression_Acquisition.ipynb",
+      "bytes": 8206,
+      "sha256": "be12c3c3b08fee5c5aa00695a3fd4c825b33f8019da12e760f5d8c262eb249a1"
+    },
+    {
+      "name": "M1A2_cumulative_review.zip",
+      "bytes": 21399823,
+      "sha256": "78df8b081e43e9d8fa4b35d54084a8e8efd936c3ab93204f7646a3863eabeaaf"
+    },
+    {
+      "name": "M1A3_to_M1E_Integrated_Research.ipynb",
+      "bytes": 12696,
+      "sha256": "87ac8f9f9ea5e15c06a2079ee17b1c5949e7cf085fe671aff2d6642d4c58a6bb"
+    },
+    {
+      "name": "M1A_Independent_Dataset_Qualification.ipynb",
+      "bytes": 8434,
+      "sha256": "555a6ed21f32191f670f8b442e3469c74a7ed8d96f7efbbb797caa105ffefbe3"
+    },
+    {
+      "name": "M1A_cumulative_review.zip",
+      "bytes": 10232610,
+      "sha256": "c155742d77edb259165ac51315d4becb18f818653d129f9e66a95ff6cb3bd7b7"
+    },
+    {
+      "name": "M1E_cumulative_review.zip",
+      "bytes": 21497657,
+      "sha256": "ed51e6294c4eaab90522b8884a5afc3819164317ebbaebb94811bf10c8edc184"
+    },
+    {
+      "name": "M1F_Targeted_Robustness.ipynb",
+      "bytes": 6484,
+      "sha256": "38fb9b966dd4ce41135fd3065d1e168033fb557f38061a54ea8a9074a1a3d949"
+    },
+    {
+      "name": "M1F_adjudicated_review.zip",
+      "bytes": 21676237,
+      "sha256": "89820a78bc43b7b7722472bb9c0e08e7e37c7272a381899129a861b360d46177"
+    },
+    {
+      "name": "M1F_adjudication.csv",
+      "bytes": 1302,
+      "sha256": "c7fc86eeec1403e8f68c102425b8b48cc6192bb0d0c3a554ff3051b49854d8b0"
+    },
+    {
+      "name": "M1F_cumulative_review.zip",
+      "bytes": 21572408,
+      "sha256": "af294e96d7915026708e3d543778fbe117263d24ff15d9e070fc614027c59db1"
+    },
+    {
+      "name": "M1G_Directional_Specificity.ipynb",
+      "bytes": 5959,
+      "sha256": "384a445e5de24c19e7f64b58a1badbbeec694d2f77e47883e2ff95dfa091a3a5"
+    },
+    {
+      "name": "M1G_adjudicated_review.zip",
+      "bytes": 21708295,
+      "sha256": "8a685ecbe403194822fe6c856171137a27f013f3dde142af523d5d89279af2ff"
+    },
+    {
+      "name": "M1G_adjudication.csv",
+      "bytes": 1607,
+      "sha256": "5eb80a5e07b4268c635f51cb474c221734807b724cb772f2b9d9c57046248069"
+    },
+    {
+      "name": "M1G_cumulative_review.zip",
+      "bytes": 21699615,
+      "sha256": "a805fefd21ec930ac80935a61284d0479b5e09b6975ba4d60ceccc8009df3b0c"
+    },
+    {
+      "name": "M2A_prospective_protocol.json",
+      "bytes": 1405,
+      "sha256": "6afedba34153e93140ded1bac838aa695a479d90696fa4a4e9fb649ba8204d7e"
+    },
+    {
+      "name": "M2B_to_M2D_Integrated_Qualification.ipynb",
+      "bytes": 10486,
+      "sha256": "24068d2e825ad70ef1aa842053f879d2468594bfbcd6ea55daec9dfaa37c019e"
+    },
+    {
+      "name": "M2D_adjudicated_review.zip",
+      "bytes": 25572120,
+      "sha256": "1f61c46b4d75ed99748666bfd6e829e16f27f09eb44507779d3e058c621c3e0e"
+    },
+    {
+      "name": "M2D_adjudication.csv",
+      "bytes": 1989,
+      "sha256": "65b82b5d8fb28eef9562fd3d7a523a9cf15426e1cd164b24c2f025a51d4b08d5"
+    },
+    {
+      "name": "M2D_cumulative_review.zip",
+      "bytes": 25564860,
+      "sha256": "3b7e2c35092b247b405e20993eda7651a9e7e3c2502c3837d041dce94a852890"
+    },
+    {
+      "name": "M2E1_Targeted_Recovery.ipynb",
+      "bytes": 6098,
+      "sha256": "6db999d7f3e64cee98f6bb3bf5f3917820116cb9a3e89a4930a45914356a12cc"
+    },
+    {
+      "name": "M2E2_to_M2F_Final_Closure.ipynb",
+      "bytes": 14417,
+      "sha256": "87441ddbb03b9af588ca410d4aaddf496c94552db1bd53bb44d41c5791f1194a"
+    },
+    {
+      "name": "M2E_adjudicated_review.zip",
+      "bytes": 25632399,
+      "sha256": "ae0fea1ef92950dbfccccae6f97755775d1fb0a6215665420b9eeebdafb7b707"
+    },
+    {
+      "name": "M2E_adjudication.csv",
+      "bytes": 1839,
+      "sha256": "041428cf0bdd1f451d703cddc5cb944627c0037526fb2705d771cb0eb4311b67"
+    },
+    {
+      "name": "M2E_cumulative_review.zip",
+      "bytes": 25602249,
+      "sha256": "0f7a383376455549879f6c158716beb1b7ce34ff37feab0207ceaf46423e7a35"
+    },
+    {
+      "name": "M2_final_adjudication.csv",
+      "bytes": 1089,
+      "sha256": "0235187f3c9a0898c6e12996b2f4b6ab5ce1712fa3f314e47139b4ac0012a296"
+    },
+    {
+      "name": "M2_final_cumulative_review.zip",
+      "bytes": 25625276,
+      "sha256": "b70ee2a6ee36b3334c113e362bc0356ff62c691b7efbce88c5ce2afa6e152563"
+    },
+    {
+      "name": "M3_Integrated_Empirical_Closure.ipynb",
+      "bytes": 12320,
+      "sha256": "cb2ca1233e4ba0bc53d3ac81a3a8d27cf9fd74c4f763bc32b83926a2da8014ab"
+    },
+    {
+      "name": "M3_adjudicated_review.zip",
+      "bytes": 18541,
+      "sha256": "95c55839c2668d5dd8c7440d1d56757dd81f78b57ac79f7fef2a8737d938519b"
+    },
+    {
+      "name": "M3_adjudication.csv",
+      "bytes": 1043,
+      "sha256": "80f14e9a27ee5c5aec3fe0b1cb0a872c023bc2214119dceb17b5110b9940e55f"
+    },
+    {
+      "name": "M3_empirical_review.zip",
+      "bytes": 17662,
+      "sha256": "d19f72cc3b72d8dd599cce34aa4c3a6624bf8142e2b0b33c9422c49add4bade6"
+    },
+    {
+      "name": "M3_protein_descriptive.csv",
+      "bytes": 1947,
+      "sha256": "71570d43c3bc5e28b6df49b8abef7df6d8021b70bf687311da2a7fcf8bcda3c4"
+    },
+    {
+      "name": "M4_M5_Integrated_Evidence_Lock.ipynb",
+      "bytes": 8402,
+      "sha256": "b300ca0e6bb8fa2f7e2ada841d291d68b42a50a11a31c2afb2f0327f7fee3e79"
+    },
+    {
+      "name": "M4_M5_review.zip",
+      "bytes": 4373,
+      "sha256": "590e01ec235a5f50f9749e50e8b45b1a28772c5e21d7540643a3503f1246f514"
+    },
+    {
+      "name": "M5_final_decisions.csv",
+      "bytes": 942,
+      "sha256": "809ae644b8db26524d85cabaaab893b68a85228996a2aeecc8f55b88fdc80daf"
+    },
+    {
+      "name": "M5_final_evidence_lock.zip",
+      "bytes": 22381,
+      "sha256": "f495dd764f13abcc1b9aa10bd765f58e067934a335cb1623dc7a17bddafef586"
+    }
+  ],
+  "limitations": [
+    "legacy ledger incomplete",
+    "raw replay incomplete",
+    "functional validation absent"
+  ]
+}

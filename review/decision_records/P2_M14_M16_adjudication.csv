@@ -1,0 +1,6 @@
+id,decision,evidence,rationale_alternative,limitation_assumption,verdict
+D338,Accept archive and derived replay,10 manifest entries; 36 network counts; 84 scaling RMSE,Retain audited records,Raw sources absent,PASS
+D339,Keep scaling exploratory,Both aggregate minima at 0.5,Do not tune on challenge,Shared control and overlapping folds,ADOPT
+D340,Authorize reporter enrichment,Design and count previews,Exact mapping or block,No functional reversion endpoint,GO
+D341,Authorize cross-line response benchmark,12 samples and explicit group metadata,Leave one line out,Three contexts only,GO
+D342,Authorize bounded association dynamics,Stable coefficient ensemble,"Synthetic state update, not causal model",No calibrated dynamics,GO

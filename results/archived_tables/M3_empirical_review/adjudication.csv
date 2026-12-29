@@ -1,0 +1,7 @@
+id,decision,evidence,rationale,alternative,assumption,limitation,verdict,reopen
+D307,Accept compact archive,15/15 hashes,Derived evidence intact,Full raw replay,Manifest accurate,Raw dependencies omitted,PASS,Hash mismatch
+D308,Retain resistance sensitivity,20 scores; 15 positive,No strict coverage,Discard sensitivity,Frozen signs,Not functional labels,ADOPT,Mapping change
+D309,Retain protein summaries,42 rows; 15 conditions,Orthogonal descriptive evidence,Cell-level inference,Reported replicate labels,Independence unresolved,ADOPT,Source discrepancy
+D310,Repair RNA demux once,R exit 1; stderr absent,Capture diagnostics,Guess HTO labels,Original workflow available,R runtime may fail,GO,Verified outputs
+D311,Reuse session files,User workflow request,Avoid repeated uploads,Always upload ZIP,Files persist in session,Runtime reset loses files,ADOPT,Hash mismatch
+D312,Close bounded empirical pathway,No functional endpoint or incremental advantage,Avoid manufactured novelty,Train model,Existing evidence retained,Orthogonal branch conditional,NO_GO_METHOD,Independent added value

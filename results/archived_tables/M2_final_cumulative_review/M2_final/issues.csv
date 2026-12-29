@@ -1,0 +1,3 @@
+stage,reason
+RNA demultiplexing,"Command '['Rscript', 'demux.R']' returned non-zero exit status 1.; requires R Seurat and Matrix; no guessed HTO labels"
+Orthogonal contrasts,[Errno 2] No such file or directory: '/content/M2_final_results/pseudobulk_pool1.csv'

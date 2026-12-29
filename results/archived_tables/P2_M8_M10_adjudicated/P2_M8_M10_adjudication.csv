@@ -1,0 +1,7 @@
+id,decision,evidence_rationale,verdict,limitation_reopen
+D327,Accept derived metrics,8/8 hashes;108 RMSE replay,PASS,No raw training replay
+D328,Close six-donor model expansion,Linear methods best; small historical cohort,ADOPT,No independent superiority
+D329,Retain neural negative result,PCA best;17 convergence warnings,ADOPT,Optimization confounded
+D330,Prioritize GSE236257 qualification,Source metadata describes reporter CRISPR and Perturb-seq,GO,No verified cell labels yet
+D331,Authorize association-network pilot,GSE261004 existing matrix with patient and sh labels,GO,Not causal or BENEIN reproduction
+D332,Block functional and original-method claims,No linked functional validation or qualified new training cohort,BLOCK,Reopen after qualified evidence

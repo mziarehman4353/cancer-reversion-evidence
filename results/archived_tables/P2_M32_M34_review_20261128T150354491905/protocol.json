@@ -1,0 +1,6 @@
+{
+  "foundation": "BLOCKED_NO_VERIFIED_EMBEDDINGS",
+  "scope": "development only; same 300 targets already evaluated",
+  "input_sha256": "9cc81d3c514fcec662e47c978e069b6076db0ccc94cf0c9a166f52092493a033",
+  "gate": "DEVELOPMENT_REVIEW_REQUIRED"
+}

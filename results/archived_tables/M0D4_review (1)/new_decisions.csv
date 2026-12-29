@@ -1,0 +1,5 @@
+id,decision,evidence,rationale,alternative,assumption,limitation,verdict
+D113,preserve historical hashes,prior manifest,detect version drift,overwrite,public sources stable,changed files need review,ADOPT
+D114,inspect processed archives,D02 exclusion,avoid filename-based rejection,exclude all RAW archives,archive accessible,size cap,ADOPT
+D115,require explicit linkage adjudication,missing endpoints,prevent false matches,automatic fuzzy join,identifiers available,manual review,ADOPT
+D116,export acquired bytes,prior compact ZIP,independent replay,manifest only,storage available,public reuse terms pending,ADOPT

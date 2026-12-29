@@ -1,0 +1,7 @@
+Figure 14. Matched-target GenePT prediction, identifier coverage, paired bootstrap comparisons and target-level error distributions (outliers omitted visually). Historical models retain original training cohorts.
+Figure 15. Source-only transfer mean RMSE, target-level excess error versus zero (outliers omitted visually), paired semantic-minus-mean intervals and deterioration counts.
+Figure 16. Nested destination-supervised development comparison, gate coverage, CRPL-minus-fixed-shrinkage intervals and matched random-gate distributions. Archived protected denotes CRPL.
+Figure 17. Separate-study HepG2 destination-supervised comparison, gate coverage, paired CRPL-minus-fixed-shrinkage intervals and random-gate distributions. 98 targets, 440 output genes.
+Figure 18. Retrospective baseline-relative deterioration and mean excess RMSE across six dependent contexts. Protected denotes CRPL; fixed_half_shrinkage denotes fixed 50% shrinkage.
+Figure 19. Interpretive evidence framework; functional restoration not established.
+All intervals are archived unadjusted paired bootstrap intervals; no model refitting performed.

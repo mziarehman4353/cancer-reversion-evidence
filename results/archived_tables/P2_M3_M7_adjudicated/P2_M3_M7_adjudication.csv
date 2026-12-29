@@ -1,0 +1,6 @@
+id,decision,evidence_rationale,verdict,limitations
+D322,Accept pilot archive,5/5 manifest entries verified,PASS,Raw matrix and fitted models absent; no full replay
+D323,Retain classification pilot,48/48 correct across four models,ADOPT,Six previously explored donors; ceiling
+D324,Prioritize response prediction,Ridge mean RMSE 0.558848 vs mean shift 0.574609,GO,Small cohort; no independent intervention
+D325,Retain exploratory representations,PCA binary ARI .741641; NMF .283133,ADOPT,In-sample clustering
+D326,Authorize nonlinear response pilot and public training data qualification,Incremental response signal and classification ceiling,GO,No foundation model or causal claims until qualified

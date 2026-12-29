@@ -1,0 +1,9 @@
+{
+  "gate": "P2_M20_M22_REVIEW_REQUIRED",
+  "reporter": false,
+  "benein": true,
+  "abstract_dynamics": true,
+  "causal": false,
+  "functional": false,
+  "original_benein_reproduction": false
+}

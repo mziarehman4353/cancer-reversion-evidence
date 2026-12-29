@@ -1,0 +1,8 @@
+id,decision,evidence_and_rationale,verdict,alternative,limitation
+397,Accept archive and historical input integrity,7/7 manifest; historical SHA matches,PASS,Retain all comparator results; no retrospective tuning,Development cohort; conditional uncertainty; no independent biological replication
+398,Accept prediction metric replay,3855368 predictions; 8492 groups,PASS,Retain all comparator results; no retrospective tuning,Development cohort; conditional uncertainty; no independent biological replication
+399,Retain learned gate evidence,98–100 of 100 random draws beaten per context; conditional on archived predictions,ADOPT,Retain all comparator results; no retrospective tuning,Development cohort; conditional uncertainty; no independent biological replication
+400,Reject current superiority claim,Fixed half shrinkage lower mean RMSE in all four conditions; intervals include zero,BLOCK,Retain all comparator results; no retrospective tuning,Development cohort; conditional uncertainty; no independent biological replication
+401,Retain destination-only comparator,No strict paired interval advantage over destination gate,MANDATORY,Retain all comparator results; no retrospective tuning,Development cohort; conditional uncertainty; no independent biological replication
+402,Freeze CRPL v1 and shrinkage for independent test,Avoid further tuning on same 193 targets,GO_CONDITIONAL,Retain all comparator results; no retrospective tuning,Development cohort; conditional uncertainty; no independent biological replication
+403,Require independent source qualification,No independent study executed; CRC efficacy untested,BLOCK_PENDING,Retain all comparator results; no retrospective tuning,Development cohort; conditional uncertainty; no independent biological replication

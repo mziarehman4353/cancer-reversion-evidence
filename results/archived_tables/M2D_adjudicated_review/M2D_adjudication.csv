@@ -1,0 +1,10 @@
+id,decision,evidence,rationale,alternative,assumption,limitation,verdict,reopen
+289,Accept compact archive integrity,14/14 manifest matches; ZIP CRC passes,Preserve exact submitted evidence,Reject archive,Manifest covers listed files,Omitted SOFT not verified,PASS,Hash mismatch
+290,Recover omitted GSE218558 SOFT,Expected SHA256 in omitted_dependencies.json,Resolve full sample design,Infer from headers,Repository version unchanged,Recovery may fail,GO,Exact hash and metadata review
+291,Restrict P1/P7 to candidate contrasts,Three columns per condition; two model backgrounds,Avoid pseudoreplication and acute-treatment mislabeling,Pool columns,Headers describe candidate groups,Full design unavailable,Conditional,Source verified timing and mapping
+292,Separate TPM and FPKM,Deposited matrix headers and SOFT,Avoid cross-scale pooling,Combine matrices,Reported scales correct,No raw counts,Mandatory,Verified harmonization
+293,Exclude ambiguous gene mappings,Missing symbols and composite identifiers,Avoid false signature coverage,Impute symbols,Exact symbols usable after QC,Coverage may be incomplete,Mandatory,Versioned mapping
+294,Allow bounded Sell archive exception,Zenodo 7817521; 673921513 bytes; repository MD5,Unique orthogonal evidence,Exclude due to size,Free Colab disk/network sufficient,No endpoint linkage yet,GO,MD5 and inventory pass
+295,Restrict GSE299427 to descriptive adaptation,Four samples; ten cycles; one per dose,Avoid cell pseudoreplication,Infer dose efficacy,SOFT design accurate,Raw TAR absent,Conditional,Verified independent units
+296,Keep scoring and method blocked,Zero qualified datasets,Avoid unsupported biological specificity,Score by filenames,Qualification necessary,No new outcomes,NO-GO,Reviewed mappings and endpoints
+297,Preserve frozen signatures,1750 rows across five sizes,Avoid post hoc tuning,Reselect genes,Archived selections are intended protocol,Historical reconstruction not replayed here,Mandatory,Documented protocol amendment

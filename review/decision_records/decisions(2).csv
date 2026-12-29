@@ -1,0 +1,6 @@
+id,verdict,decision,evidence,alternative,assumption,limitation,gate
+353,PASS,Accept derived archive,9/9 hashes; 12 reporter metrics replayed,Reject archive,Exported records accurate as archived,Raw workbook and simulation replay outstanding,GO derived analysis
+354,ADOPT,Preserve reporter results,Weak rank agreement despite lower RMSE,Discard weak results,Target labels only,Controls and shared enrichment offsets,GO stronger baselines
+355,ADOPT,Preserve abstract withdrawal,8064 complete trajectories,Interpret biologically,Abstract association dynamics,No calibrated biological time,GO descriptive sensitivity
+356,GO,Group-held-out reporter modelling,"97 labels, two replicate labels",More small cohort simulations,Guide features available in archive,Not independent biological validation,GO exploratory
+357,BLOCK,Original method and final lock,No independent large benchmark,Claim novelty now,Novelty requires independent evidence,Foundation models and BENEIN reproduction pending,NO GO manuscript final

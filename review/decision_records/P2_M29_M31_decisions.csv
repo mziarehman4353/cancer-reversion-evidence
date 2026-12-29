@@ -1,0 +1,6 @@
+id,decision,evidence_and_limitation,verdict
+D363,Accept manifest and RMSE replay,9/9 hashes; 1200/1200 RMSE,PASS
+D364,Retain weak model advantage,Extra Trees mean RMSE 0.083472 vs mean 0.083689,ADOPT
+D365,Matched coverage comparison,Ridge selective improvement modest; matched baseline needed,GO
+D366,Reuse frozen design,Avoid raw download for development comparisons; no contextual embeddings possible from design alone,GO
+D367,Foundation model conditional,No verified checkpoint or embeddings yet; independent benchmark outstanding,BLOCK

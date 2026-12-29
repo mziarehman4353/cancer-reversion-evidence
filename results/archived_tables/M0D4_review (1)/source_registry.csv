@@ -1,0 +1,8 @@
+dataset,name,candidate_doi,candidate_geo,role,other_locator,status
+D01,BENEIN,10.1002/advs.202402132,GSE327208,direct molecular response,,CANDIDATE_NOT_APPROVED
+D02,REVERT,10.1002/advs.202412503,GSE283167,normal/tumor reference,,CANDIDATE_NOT_APPROVED
+D03,CRC organoid biobank,10.1016/j.xcrm.2026.102840,GSE294511,baseline phenotype linkage,10.17632/hr94h42xdc.3,CANDIDATE_NOT_APPROVED
+D04,Drug-induced phenotypic landscape,,,specificity controls,PMC9170716,CANDIDATE_NOT_APPROVED
+D05,OncoTrack,10.1038/ncomms14262,,external pharmacogenomics,,CANDIDATE_NOT_APPROVED
+D06,CRC proteotranscriptomic organoids,10.1186/s13046-022-02591-z,,supporting multiomics,,CANDIDATE_NOT_APPROVED
+D07,CRC organoid drug response,,,chemotherapy molecular control,PMC6317967,CANDIDATE_NOT_APPROVED

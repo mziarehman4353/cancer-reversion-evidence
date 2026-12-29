@@ -1,0 +1,7 @@
+id,decision,evidence,rationale,alternative,assumption,limitation,verdict,reopen_trigger
+259,Accept M1F archive,10/10 manifest hashes; 35/35 ranking summaries replayed,Preserve original bytes,Full matrix replay,Derived tables sufficient for summary replay,Not raw replay,PASS,Hash or replay mismatch
+260,Reject signature size invariance,25: AUROC 0; 100–500: 1,Avoid outcome-selected size,Select best size,Same eight models,Post hoc,ADOPT,Independent prespecified test
+261,Reject incremental ranking claim,Both magnitude baselines AUROC 1,No observed advantage,Train classifier,Eight model IDs,Ceiling and small sample,NO-GO,Independent endpoint
+262,Retain bounded comparator,2507 scores; 62 extreme; 2042 small panels,Numerical stability only,Relative score,Positive original denominator,No omitted pairs recovered,ADOPT,Raw distance reconstruction
+263,Authorize directional specificity challenge,30/30 held-out positive but size-dependent transfer,Separate direction from magnitude,Stop empirical work,Common symbols and source scales,Post hoc; no functional endpoint,GO,Mapping or replay failure
+264,Block original algorithm,No incremental evidence or functional labels,Avoid unsupported novelty,Develop model now,Existing evidence only,Independent validation absent,NO-GO,New independent evidence

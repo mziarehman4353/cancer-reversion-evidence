@@ -1,0 +1,27 @@
+﻿doi,note,pmids,resolved,resource,url
+10.1002/advs.202402132,,,True,BENEIN,
+10.1002/advs.75708,,,True,BENEIN correction: inspect impact,
+10.1002/advs.202412503,,,True,REVERT,
+10.1038/s41592-023-02144-y,,,True,scPerturb,
+10.1038/s41588-025-02169-3,,,True,HepG2,
+10.1083/jcb.202204001,,,True,Sell organoids,
+10.1038/s41592-025-02772-6,,,True,simple baselines,
+10.1038/s41592-025-02980-0,,,True,generalization benchmark,
+10.1038/s43588-025-00912-8,,,True,Scouter,
+10.1093/bioinformatics/btag307,,,True,PertAdapt,
+10.1016/j.cell.2022.05.013,,,True,Replogle Perturb-seq,
+10.1002/advs.75708,,42138980,True,GSE327208,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE327208
+10.1002/advs.202412503,,39840939,True,GSE283167,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283167
+10.1084/jem.20191130,,31753849,True,GSE125970,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125970
+10.1016/j.xcrm.2025.102421,,41118768,True,GSE237623,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237623
+10.1038/s41419-024-06680-z,,38684650,True,GSE248274,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE248274
+,,,False,GSE261004,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261004
+,,,False,GSE218558,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE218558
+10.1038/s41467-024-46285-w,,38472198,True,GSE236257,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE236257
+10.1038/s41588-025-02169-3,,40259084,True,GSE264667,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264667
+10.1038/s41419-025-07855-y,,40664638,True,GSE299427,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299427
+10.5281/zenodo.7817521,,,False,Zenodo 7817521,https://zenodo.org/records/7817521
+10.5281/zenodo.10833191,,,False,Zenodo 10833191,https://zenodo.org/records/10833191
+10.5281/zenodo.13350497,,,False,Zenodo 13350497,https://zenodo.org/records/13350497
+,manual confirmation required; candidates retained,,False,GenePT a simple but effective foundation model for genes and cells built from ChatGPT,
+,manual confirmation required; candidates retained,,False,Reactome pathway knowledgebase 2024,

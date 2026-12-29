@@ -1,0 +1,14 @@
+{
+  "gate": "M1F_REVIEW_REQUIRED",
+  "training_authorized": false,
+  "method_authorized": false,
+  "limitations": [
+    "post hoc sensitivity, not independent confirmation",
+    "lane provenance unresolved",
+    "functional endpoint unavailable",
+    "bounded scores preserve ordering per comparison",
+    "published methods not reproduced"
+  ],
+  "input_sha256": "ed51e6294c4eaab90522b8884a5afc3819164317ebbaebb94811bf10c8edc184",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]"
+}

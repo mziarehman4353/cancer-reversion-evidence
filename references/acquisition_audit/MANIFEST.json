@@ -1,0 +1,21 @@
+{
+  "01_master.bib": "a3aa286cc199fa68d8ab5829b096b1e3449a59b4f4ef26eebf1ccb99ce51329e",
+  "citation_placement.csv": "723e2e8c56e128346de5dc55b21c78441c6e3c3e39997397571fc6a49a5b7d1d",
+  "novelty_review_candidates.csv": "582eb22a4eb9a016805090404fd5987c9c32779ee674eaf6657b47eaec511e58",
+  "01_master.csv": "5fa4e64f9031d945a548116ead183ebdf3b27e56943549f5d9eb3ca96c0d0ae5",
+  "excluded.csv": "406f7429b9e5ff2083e99abbfb00480e1bbdb92caa87cf26d8ccf36ca26ac33a",
+  "mandatory_repository_records.bib": "4b4ae62122e335d21805290e7057bf34cd1b3ccf2a54208c63ab3e33af7356cc",
+  "04_manuscript_candidates.bib": "b18ead8d3622691b46eab362eb45dc917578f3acd78ddf6e5a0923cf225be62b",
+  "03_relevant.bib": "20959313ab0bb2d1b30f37f18d83ccf61f114799df0c1179773db467d74e493b",
+  "04_manuscript_candidates.csv": "b7678a4de67cf7baab44a0b4641eaaa2b16e844f262fd43b7e8d4433f3b2a195",
+  "02_quality.csv": "80f010851f4c07eb6588b2ab2fa8b478cb1a950b02c839149dc36729c3834f8e",
+  "journal_verification.csv": "60907776658e7650d74a3a888a72df97b5959c0fb88a959f9194e1ed09d7fde6",
+  "02_quality.bib": "81c1983ec97bb3d9a34d5ea9096431c656d09cce559a61f72b3758f1b204bf36",
+  "audit.json": "d6333d0c70dfc02e3ae1f7de39b444b097bd54c3c9b8836a5287c45cbb471db0",
+  "03_relevant.csv": "24ac571038eba3ea47d63584b78490325f9d8656137808a6dd658a586ea8a5a1",
+  "mandatory_mapping.csv": "03df3658f50dce74cc2406b830c9b66a98231c966d944e9efbc1ac6d84410495",
+  "mandatory_resolved.bib": "c8a8be5bb3831e803ed74c39b389d2515b2449cb2294544baff6c065c8f5fa8f",
+  "05_essential_core.csv": "2f937648fdab6e4d9f04426fde3c32c29dd6afe35c7e2bf988e96320de530fe7",
+  "api_errors.csv": "e2245bee5c05429ce27b97317d93f202e483b681760777c9f8e26d3ddfd9f5ec",
+  "05_essential_core.bib": "068b9b1823e73e4a3d3707e863f766b2048fc27165c1858469d08e9467a52077"
+}

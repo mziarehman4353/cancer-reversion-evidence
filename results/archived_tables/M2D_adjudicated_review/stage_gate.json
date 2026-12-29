@@ -1,0 +1,7 @@
+{
+  "gate": "M2D_AUDITED_M2E_TARGETED_RECOVERY_AUTHORIZED_SCORING_BLOCKED",
+  "qualified_new_datasets": 0,
+  "method_authorized": false,
+  "training_authorized": false,
+  "input_sha256": "3b7e2c35092b247b405e20993eda7651a9e7e3c2502c3837d041dce94a852890"
+}

@@ -1,0 +1,6 @@
+id,decision,evidence,rationale_limitation,gate
+380,Archive and metric replay,7/7 hashes; 3245 metric groups; five bootstrap intervals reproduced,Accept archived evidence; raw embedding archive absent,PASS
+381,Semantic candidate,Two unadjusted intervals exclude zero,Retain semantic branch; no confirmatory claim,GO
+382,Unconditional fusion,All three fusion intervals include zero,Do not assume complementarity,DEFER
+383,External context,"RPE1 same study, different cell line",Freeze transfer protocol; independent study remains necessary,GO
+384,Shared target and gene mapping,Exact matching only; coverage unknown,Block if fewer than 50 shared targets or 100 outputs,CONDITIONAL

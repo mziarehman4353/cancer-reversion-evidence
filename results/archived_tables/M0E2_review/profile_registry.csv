@@ -1,0 +1,57 @@
+profile,kind,cells,full_total,shared_total
+CACO2_N_1,bulk,,19064676,18219256
+CACO2_N_2,bulk,,21779666,20830392
+CACO2_MHF_1,bulk,,17145072,16358093
+CACO2_MHF_2,bulk,,18349402,17448905
+HCT116_N_1,bulk,,23035681,21998239
+HCT116_N_2,bulk,,25675786,24539399
+HCT116_MHF_1,bulk,,21925290,20863754
+HCT116_MHF_2,bulk,,23638732,22501392
+HT29_N_1,bulk,,21592704,20730937
+HT29_N_2,bulk,,22997106,22083583
+HT29_MHF_1,bulk,,24534352,23553236
+HT29_MHF_2,bulk,,20056145,19143584
+Colon-1|Enteriendocrine,intestinal_sample_celltype,7.0,128538,111977
+Colon-1|Enterocyte,intestinal_sample_celltype,297.0,3479656,2410165
+Colon-1|Goblet,intestinal_sample_celltype,442.0,4524804,3665035
+Colon-1|Paneth-like,intestinal_sample_celltype,105.0,2456021,2122189
+Colon-1|Progenitor,intestinal_sample_celltype,711.0,16448241,13593343
+Colon-1|Stem Cell,intestinal_sample_celltype,104.0,2284051,1827987
+Colon-1|TA,intestinal_sample_celltype,153.0,4364534,3682286
+Colon-2|Enteriendocrine,intestinal_sample_celltype,7.0,95177,82559
+Colon-2|Enterocyte,intestinal_sample_celltype,578.0,6086096,4541168
+Colon-2|Goblet,intestinal_sample_celltype,329.0,2996102,2457706
+Colon-2|Paneth-like,intestinal_sample_celltype,253.0,3549861,3099080
+Colon-2|Progenitor,intestinal_sample_celltype,1138.0,19998813,17050913
+Colon-2|Stem Cell,intestinal_sample_celltype,37.0,632000,537028
+Colon-2|TA,intestinal_sample_celltype,311.0,7095860,6129515
+Ileum-1|Enteriendocrine,intestinal_sample_celltype,22.0,304432,268846
+Ileum-1|Enterocyte,intestinal_sample_celltype,1617.0,13114534,10803867
+Ileum-1|Goblet,intestinal_sample_celltype,164.0,2400916,2046999
+Ileum-1|Paneth-like,intestinal_sample_celltype,29.0,445334,380684
+Ileum-1|Progenitor,intestinal_sample_celltype,491.0,7710017,6499119
+Ileum-1|Stem Cell,intestinal_sample_celltype,179.0,2866796,2317351
+Ileum-1|TA,intestinal_sample_celltype,243.0,5089758,4316986
+Ileum-2|Enteriendocrine,intestinal_sample_celltype,20.0,201543,174655
+Ileum-2|Enterocyte,intestinal_sample_celltype,2635.0,20785125,16304687
+Ileum-2|Goblet,intestinal_sample_celltype,163.0,1534991,1316541
+Ileum-2|Paneth-like,intestinal_sample_celltype,67.0,608687,527727
+Ileum-2|Progenitor,intestinal_sample_celltype,351.0,4884976,4173844
+Ileum-2|Stem Cell,intestinal_sample_celltype,71.0,900774,755034
+Ileum-2|TA,intestinal_sample_celltype,115.0,2787751,2454625
+Rectum-1|Enteriendocrine,intestinal_sample_celltype,33.0,548428,463270
+Rectum-1|Enterocyte,intestinal_sample_celltype,434.0,5232154,3839786
+Rectum-1|Goblet,intestinal_sample_celltype,623.0,8661627,7115273
+Rectum-1|Paneth-like,intestinal_sample_celltype,171.0,3028179,2541276
+Rectum-1|Progenitor,intestinal_sample_celltype,1136.0,22075486,17758734
+Rectum-1|Stem Cell,intestinal_sample_celltype,222.0,5680665,4699977
+Rectum-1|TA,intestinal_sample_celltype,223.0,6365980,5364301
+Rectum-2|Enteriendocrine,intestinal_sample_celltype,39.0,294240,252793
+Rectum-2|Enterocyte,intestinal_sample_celltype,158.0,1509434,1105449
+Rectum-2|Goblet,intestinal_sample_celltype,298.0,2762156,2330353
+Rectum-2|Paneth-like,intestinal_sample_celltype,134.0,1853810,1608422
+Rectum-2|Progenitor,intestinal_sample_celltype,329.0,4039487,3146577
+Rectum-2|Stem Cell,intestinal_sample_celltype,47.0,927345,765748
+Rectum-2|TA,intestinal_sample_celltype,51.0,1174247,991744
+GSM8657092_141N_filtered_feature_bc_matrix,organoid_all_barcodes_unfiltered,15264.0,173652004,150234862
+GSM8657093_141T_filtered_feature_bc_matrix,organoid_all_barcodes_unfiltered,13943.0,147085292,120705384

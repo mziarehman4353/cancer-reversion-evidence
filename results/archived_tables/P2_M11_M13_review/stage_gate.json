@@ -1,0 +1,9 @@
+{
+  "gate": "P2_M11_M13_REVIEW_REQUIRED",
+  "association_pilot": true,
+  "causal_grn": false,
+  "BENEIN_reproduction": false,
+  "new_training_cohort_qualified": false,
+  "functional_validation": false,
+  "foundation_models": false
+}

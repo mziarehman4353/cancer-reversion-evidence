@@ -1,0 +1,10 @@
+{
+  "gate": "M1A_METADATA_REVIEW_REQUIRED",
+  "approved_datasets": 0,
+  "training_authorized": false,
+  "input_sha256": "3ba08b3596bcd063db7d4aa5d23649e6d23d5ae9378142da317a095b14d3dfca",
+  "utc": "2026-11-27T16:07:20.604130+00:00",
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "requests": "2.32.4"
+}

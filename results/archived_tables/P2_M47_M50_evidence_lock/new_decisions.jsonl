@@ -1,0 +1,7 @@
+{"id": "D422", "decision": "Accept available manifest replay", "evidence": "264/264", "limitation": "Not raw or nested replay"}
+{"id": "D423", "decision": "Accept bootstrap replay", "evidence": "54 comparisons", "limitation": "Conditional on predictions"}
+{"id": "D424", "decision": "Preserve accuracy reliability tradeoff", "evidence": "Six matched conditions", "limitation": "Post hoc; shared contexts; fallback ties"}
+{"id": "D425", "decision": "Keep Phase I immutable", "evidence": "Existing evidence lock", "limitation": "No new efficacy claims"}
+{"id": "D426", "decision": "Close model development", "evidence": "Shrinkage lower mean RMSE in six conditions", "limitation": "Not universal superiority"}
+{"id": "D427", "decision": "Block algorithm novelty and functional efficacy", "evidence": "No qualified proof", "limitation": "Source verified novelty pending"}
+{"id": "D428", "decision": "Authorize bounded empirical drafting only", "evidence": "Claim register", "limitation": "Not submission authorization"}

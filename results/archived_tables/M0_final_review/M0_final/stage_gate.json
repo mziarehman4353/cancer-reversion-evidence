@@ -1,0 +1,11 @@
+{
+  "gate": "M0_BOUNDED_FEASIBILITY_CLOSED_EMPIRICAL_ONLY_METHOD_M1_BLOCKED",
+  "retained_scores": 1584,
+  "retained_controls": 36,
+  "quarantined_scores": 264,
+  "quarantined_controls": 6,
+  "independent_replay": false,
+  "functional_validation": false,
+  "adhesion_tested": false,
+  "input_sha256": "4b8405f38eeaca98c2f9a31fe38112f1cd37f967108cf4afac78017f9134fc7b"
+}

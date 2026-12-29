@@ -1,0 +1,7 @@
+{
+  "gate": "M2E_RECOVERY_REVIEW_REQUIRED",
+  "qualified_new_datasets": 0,
+  "scoring_authorized": false,
+  "method_authorized": false,
+  "training_authorized": false
+}

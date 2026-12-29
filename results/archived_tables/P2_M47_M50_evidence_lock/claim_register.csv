@@ -1,0 +1,12 @@
+claim,source,status,boundary
+Reference dependence,M0_final_review.zip,Descriptive support,No universal normal state
+Directional specificity,M1G_cumulative_review.zip,Limited support,Magnitude baselines competitive
+Resistance alignment,M4_M5_review.zip,Descriptive support,Not functional reversion
+CRC transfer,P2_M17_M19_review.zip,Negative transfer in three held-out lines,Three lines only
+Regulatory dynamics,P2_M20_M22_review.zip,Associational and simulated,Not causal or biological persistence
+Reporter prediction,P2_M26_M28_review_20261128T103526643112.zip,Conditional prediction,Source measurement required
+Semantic utility,P2_M35_M37_review_20261128T152144303799.zip,Development support,Context dependent
+CRPL accuracy,P2_M44B_M46C_review_20261129T064327390690.zip,Superiority unsupported,Fixed shrinkage lower mean RMSE
+CRPL protection,comparative_summary.csv,Descriptive lower harm frequency,Fallback ties; post hoc; not guarantee
+Functional reversion,M4_M5_review.zip,Unsupported,No qualified functional endpoint
+Method novelty,None,Pending,Focused source verified audit required

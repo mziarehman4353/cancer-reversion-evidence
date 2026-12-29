@@ -1,0 +1,5 @@
+id,decision,evidence,rationale,alternative,assumption,limitation,verdict
+D126,Target 19 discovered spreadsheets,M0D4 candidate_links.csv,Direct source files before new search,Broader acquisition,Links may remain accessible,Content unknown,ADOPT
+D127,Separate structural QC from endpoint approval,M0D5 empty linkage,Prevent false ground truth,Automatic header-based joins,Manual adjudication possible,No automatic biological closure,ADOPT
+D128,Replay historical fingerprints and quarantine drift,M0D4 manifest,Version integrity,Overwrite silently,Historical hashes available,Remote files may change,ADOPT
+D129,Bound recovery and require scope decision,M0D5 blocked hypotheses,Avoid endless acquisition,Expand shortlist immediately,Existing candidates may suffice,Functional evidence may remain unavailable,ADOPT

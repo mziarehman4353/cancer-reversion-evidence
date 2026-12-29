@@ -1,0 +1,3 @@
+id,decision,evidence,rationale,alternative,assumption,limitation,verdict
+M0-D101,CPU acquisition only,M0-D1 gate,avoid premature modeling,GPU training,processed data accessible,network access not guaranteed,ADOPT
+M0-D102,fail closed on unverified evidence,reviewer concerns and incomplete linkage,avoid unsupported claims,automatic inclusion,manual adjudication possible,requires source review,ADOPT

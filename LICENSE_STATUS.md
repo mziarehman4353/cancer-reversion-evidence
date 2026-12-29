@@ -1,0 +1,3 @@
+# Licensing and release status
+
+No code/data license was specified by the authors. This package does not assign one or assert redistribution rights for third-party datasets, images or embeddings. Keep the repository private or restricted until authors approve an appropriate code license, check third-party terms and institutional requirements, and review the contained metadata. The historical evidence archive bytes are preserved rather than silently edited. Do not assume anonymous peer review merely because the README does not name authors; review archive metadata and notebook contents before sharing.

@@ -1,0 +1,78 @@
+{
+  "historical_checks": [
+    [
+      "scores.csv",
+      "PASS"
+    ],
+    [
+      "frozen_signatures.csv",
+      "PASS"
+    ],
+    [
+      "issues_new.csv",
+      "PASS"
+    ],
+    [
+      "metadata.csv",
+      "PASS"
+    ],
+    [
+      "protein_condition_means.csv",
+      "PASS"
+    ],
+    [
+      "stage_gate.json",
+      "PASS"
+    ],
+    [
+      "decisions.csv",
+      "PASS"
+    ],
+    [
+      "rna_contrasts.csv",
+      "PASS"
+    ],
+    [
+      "coverage.csv",
+      "PASS"
+    ],
+    [
+      "mapping.csv",
+      "PASS"
+    ],
+    [
+      "R_preflight.log",
+      "PASS"
+    ],
+    [
+      "matrix_qc.csv",
+      "PASS"
+    ],
+    [
+      "demux.R",
+      "PASS"
+    ],
+    [
+      "input_provenance.csv",
+      "PASS"
+    ],
+    [
+      "adjudication.csv",
+      "PASS"
+    ],
+    [
+      "protein_contrasts.csv",
+      "PASS"
+    ],
+    [
+      "rna_multiplexing_key.tsv",
+      "PASS"
+    ]
+  ],
+  "resistance_range_max_error": 0.0,
+  "protein_summary_max_error": 3.552713678800501e-15,
+  "gate": "M5_BOUNDED_EMPIRICAL_LOCK_MANUSCRIPT_AUTHORIZED",
+  "method_authorized": false,
+  "functional_validation": false,
+  "historical_raw_replay": false
+}

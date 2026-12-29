@@ -1,0 +1,14 @@
+{
+  "gate": "P2_M8_M10_REVIEW_REQUIRED",
+  "response": "historical donor-held-out pilot",
+  "related_condition_transfer": "not intervention-specific prediction",
+  "representation": "held-out reconstruction",
+  "foundation_models": "not executed",
+  "regulatory_network": "not executed",
+  "new_training_cohort": "not qualified",
+  "functional_validation": false,
+  "novelty": false,
+  "python": "3.13.18",
+  "sklearn": "1.6.1",
+  "source_sha256": "ebf350b94f64115d4d0cc6cd621eaae4f0af77dda3b6a81f048104a2aa894f2a"
+}

@@ -1,0 +1,10 @@
+id,decision,evidence,rationale,alternative,assumption,limitation,verdict,reopen
+D298,Accept compact integrity,9/9 hashes; 2 reported recoveries,Accept derived evidence only,Require full source replay,Compact manifest accurate,Large sources absent,PASS,Hash mismatch
+D299,Restrict DR interpretation,GEO DR titles and series summary,Avoid acute cytotoxicity claims,Acute negative control,Metadata labels valid,Timing unknown,ADOPT,Original protocol resolves timing
+D300,Accept candidate column mapping,18 unique model/treatment/rep matches,Preserve model units,Treat columns as donors,Header labels accurate,Replicate independence unknown,DESCRIPTIVE,Mapping contradiction
+D301,Separate scales,P1 FPKM P7 TPM,Avoid pooling,Pool matrices,Deposited scales correct,Cross-platform effects,ADOPT,Comparable source measurements
+D302,Block strict signatures,20/20 incomplete coverage,Respect frozen protocol,Replace genes,Exact symbols required,Missing mappings,BLOCK,Verified exact mappings
+D303,Available-gene sensitivity,194–197 of 200 primary genes,Explore without replacing genes,No scores,Signs frozen,Post hoc coverage rule,GO_DESCRIPTIVE,Independent full coverage
+D304,Orthogonal condition-level assessment,Original Rmd HTO demux and line/medium join,Avoid cell pseudoreplication,Cell-level correlation,Original demux available,No paired cells,CONDITIONAL,Verified condition linkage
+D305,Terminate M2 acquisition expansion,Two recovery targets reported successful,Bound resources,More discovery,Current evidence sufficient for adjudication,Functional validation unresolved,GO_CLOSURE,New independently justified evidence
+D306,Block method and training,No incremental ranking benefit or qualified functional endpoint,Avoid unsupported novelty,Train classifier,Prior results retained,Small cohorts,NO_GO,Independent evidence of added value

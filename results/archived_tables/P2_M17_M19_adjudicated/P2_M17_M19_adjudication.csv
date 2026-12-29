@@ -1,0 +1,6 @@
+id,decision,evidence,rationale_alternative,limitation,verdict
+343,Accept derived metrics,5/5 hashes; 9/9 RMSE,Retain negative results,Raw training not replayed,PASS
+344,Repair guide mapping,Numbering restarts,Gene prefix and unique IDs rather than global sequence,Positional mapping not sequence proof,GO
+345,Refit recurrent associations,No regulator target overlap,Explicit leave-one-patient-out regulator prediction,Not causal or temporal,GO
+346,Retain negative transfer,Both models worse in all three lines,No retrospective tuning,Three contexts only,ADOPT
+347,Defer final lock,Two branches blocked,Corrective batch before final benchmark,No functional or mechanistic reproduction,GO

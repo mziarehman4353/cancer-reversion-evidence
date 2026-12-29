@@ -1,0 +1,10 @@
+id,decision,evidence,verdict,limitation,alternative
+D206,Require malignant reference control,CACO2 positive toward both organoids,Adopt,Exploratory derived profiles; no independent functional validation,Retain conventional descriptive analysis
+D207,Reject proximity as sufficient reversion evidence,All five CACO2 tumor scores exceed normal scores,Adopt,Exploratory derived profiles; no independent functional validation,Retain conventional descriptive analysis
+D208,Retain descriptive context pattern,Six feature-denominator configurations,Adopt,Exploratory derived profiles; no independent functional validation,Retain conventional descriptive analysis
+D209,Reject denominator or target inclusion as sole explanation,Pattern persists across policies,Adopt,Exploratory derived profiles; no independent functional validation,Retain conventional descriptive analysis
+D210,Report replicate sensitivity,133/220 mixed CACO2 configurations,Adopt,Exploratory derived profiles; no independent functional validation,Retain conventional descriptive analysis
+D211,Distinguish projection from distance reduction,HT29 positive dot for 44 references but negative squared reduction,Adopt,Exploratory derived profiles; no independent functional validation,Retain conventional descriptive analysis
+D212,Reject calibrated certification,No matched platform specimens,No-go,Exploratory derived profiles; no independent functional validation,Retain conventional descriptive analysis
+D213,Retain bounded empirical pathway,Three contexts only; no independent endpoint,Conditional,Exploratory derived profiles; no independent functional validation,Retain conventional descriptive analysis
+D214,Block algorithm development,Novelty and validation unresolved,No-go,Exploratory derived profiles; no independent functional validation,Retain conventional descriptive analysis

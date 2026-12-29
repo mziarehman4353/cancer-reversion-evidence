@@ -1,0 +1,4 @@
+﻿error,params,url
+request failed after retries,None,https://api.crossref.org/works/10.5281/zenodo.7817521
+request failed after retries,None,https://api.crossref.org/works/10.5281/zenodo.10833191
+request failed after retries,None,https://api.crossref.org/works/10.5281/zenodo.13350497

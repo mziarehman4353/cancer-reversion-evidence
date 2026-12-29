@@ -1,0 +1,12 @@
+dataset,stage,detail,utc
+D01,download,"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1002%2Fadvs.202402132&format=json&resultType=core: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",2026-11-27T14:39:42.692746+00:00
+D02,download,"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1002%2Fadvs.202412503&format=json&resultType=core: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",2026-11-27T14:39:43.652888+00:00
+D03,download,"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.xcrm.2026.102840&format=json&resultType=core: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",2026-11-27T14:39:44.653857+00:00
+D04,download,"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3APMC9170716+AND+SRC%3APMC&format=json&resultType=core: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",2026-11-27T14:39:45.223867+00:00
+D05,download,"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fncomms14262&format=json&resultType=core: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",2026-11-27T14:39:46.204858+00:00
+D06,download,"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13046-022-02591-z&format=json&resultType=core: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",2026-11-27T14:39:47.183560+00:00
+D07,download,"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3APMC6317967+AND+SRC%3APMC&format=json&resultType=core: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",2026-11-27T14:39:47.742599+00:00
+D01,download,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE125nnn/GSE125970/suppl/GSE125970_scale_data.txt.gz: size cap,2026-11-27T14:39:54.354389+00:00
+D02,excluded_raw,GSE283167_RAW.tar,2026-11-27T14:39:56.402430+00:00
+D03,excluded_raw,GSE294511_RAW.tar,2026-11-27T14:40:01.398476+00:00
+D03,download,https://api.mendeley.com/datasets/hr94h42xdc/versions/3: 401 Client Error: Unauthorized for url: https://api.mendeley.com/datasets/hr94h42xdc/versions/3,2026-11-27T14:40:03.596425+00:00

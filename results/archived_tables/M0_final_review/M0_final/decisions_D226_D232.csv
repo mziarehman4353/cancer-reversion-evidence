@@ -1,0 +1,8 @@
+id,decision,evidence,rationale,alternative,limitation,verdict
+D226,Verify outer manifest,8/8 hashes and sizes match,Accept archive integrity only,Full source replay,Manifest is not biological validation,PASS
+D227,Quarantine wrong pathway,R-HSA-381426 is IGF transport not adhesion,Exclude 264 scores and 6 summaries,Retrospective substitution rejected,Adhesion remains untested,ADOPT
+D228,Retain six pathways,1584 scores and 36 summaries,Descriptive molecular evidence,Discard entire run,No functional endpoint,CONDITIONAL
+D229,Separate global and pathway convergence,HT29 36/44 positive cell cycle and DNA repair,Avoid global biological inference,Global-only scoring,Reference dependence remains,ADOPT
+D230,Interpret random controls descriptively,6 context-pathway pairs exceed q95 in both denominators,No biological significance claims,Formal inference rejected,Random sets not biological replicates,ADOPT
+D231,Close bounded feasibility,Existing evidence supports descriptive audit,Avoid endless exploratory tuning,New algorithm,Independent validation and novelty absent,GO_EMPIRICAL_ONLY
+D232,Withhold original method M1,No calibrated uncertainty or independent functional evidence,Require external validation before method development,Train model now,No defensible target,NO_GO

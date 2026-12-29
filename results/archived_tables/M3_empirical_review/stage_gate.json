@@ -1,0 +1,11 @@
+{
+  "gate": "M3_EMPIRICAL_CLOSURE_REVIEW_REQUIRED",
+  "rna_scores": 0,
+  "functional_validation": false,
+  "method_authorized": false,
+  "training_authorized": false,
+  "issues": [
+    "R package preflight failed; see R_preflight.log",
+    "Orthogonal RNA contrasts blocked"
+  ]
+}

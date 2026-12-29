@@ -1,0 +1,8 @@
+id,expected,source_name,source_description,source_genes,shared_genes
+R-HSA-109581,apoptosis,Apoptosis,R-HSA-109581,168,153
+R-HSA-1640170,cell cycle,Cell Cycle,R-HSA-1640170,657,589
+R-HSA-2262752,cellular responses to stress,Cellular responses to stress,R-HSA-2262752,792,683
+R-HSA-73894,DNA repair,DNA Repair,R-HSA-73894,312,271
+R-HSA-6805567,keratinization,Keratinization,R-HSA-6805567,217,60
+R-HSA-381426,cell adhesion,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs),R-HSA-381426,124,90
+R-HSA-195721,signaling by WNT,Signaling by WNT,R-HSA-195721,287,231

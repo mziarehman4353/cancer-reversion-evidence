@@ -1,0 +1,34 @@
+{
+  "manifest_replay.csv": {
+    "sha256": "62ed249f6d5e9b044d8d904b066037dd6901aeb857d9dbca0cdea6e6c4c1d2e1",
+    "bytes": 15281
+  },
+  "bootstrap_replay.csv": {
+    "sha256": "8aac19402be8c9953b00310b15ae4f4cc76ea9393d70f3bdd2ed22e733675ab7",
+    "bytes": 7413
+  },
+  "claim_register.csv": {
+    "sha256": "fc6491ca5f83148bd00d82245e8025e23fb3696063572bae80c9ec87148eb3d3",
+    "bytes": 1090
+  },
+  "new_decisions.jsonl": {
+    "sha256": "9eb9514efe160dd87454c2558721c7f782d87cdd5340d44a5545f0d1479da3db",
+    "bytes": 1017
+  },
+  "archive_inventory.csv": {
+    "sha256": "d8f7554b3304a9cd260bce9c9033234c6201fde6c41d2227a8d22b86f1e29049",
+    "bytes": 4277
+  },
+  "status.json": {
+    "sha256": "54e5f9b97e8932a4dd3387a2d9a216f11a6929ebcc804e27e116b44618e30d3f",
+    "bytes": 225
+  },
+  "decision_file_inventory.csv": {
+    "sha256": "30bcc30f0c2a42b67b664262034242845bfd74798b5da133b27328b1e6da266a",
+    "bytes": 2102
+  },
+  "comparative_summary.csv": {
+    "sha256": "534e7b4508b55526035a957d7120b8fcb6aa670a8f502e37944986fa07a9a6dd",
+    "bytes": 7719
+  }
+}

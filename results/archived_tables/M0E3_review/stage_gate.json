@@ -1,0 +1,13 @@
+{
+  "gate": "M0_E3_DESCRIPTIVE_COMPARABILITY_REVIEW_REQUIRED",
+  "input_sha256": "4faee8c99c5e645a8ad884be5d0d5e711de4d49eadbd127637047ae719016518",
+  "control_reference_profiles": 50,
+  "intervention_scoring": false,
+  "training": false,
+  "limitations": [
+    "Platform and biology confounded",
+    "No matched cross-platform specimens",
+    "Correction unresolved",
+    "30-cell cutoff descriptive only"
+  ]
+}

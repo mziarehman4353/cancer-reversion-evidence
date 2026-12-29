@@ -1,0 +1,8 @@
+{
+  "input_sha256": "0b82de8b37907e94f683bbd3dfdd2755230a0901b7c1fb24651eb2063fb9d8a2",
+  "scope": "exploratory target-held-out replicate calibration; source replicate target measurement required",
+  "controls": "all 97 labels retained; not all are biological targets",
+  "bootstrap": "conditional on fitted predictions; not independent biological replication",
+  "seed": 2026,
+  "gate": "REVIEW_REQUIRED"
+}

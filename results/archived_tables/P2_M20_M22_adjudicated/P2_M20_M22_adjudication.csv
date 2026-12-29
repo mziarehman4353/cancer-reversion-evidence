@@ -1,0 +1,6 @@
+id,decision,evidence,limitation,verdict
+D348,Accept derived archive,7/7 hashes; dynamics replay max 2.04e-14,raw training not replayed,PASS
+D349,Retain recurrent prediction,7/7 patients improved,conditional association only,ADOPT
+D350,Repair reporter at gene level,EGFP suffix mismatch,no sequence mapping; block if multiplicity differs,GO
+D351,Simulate abstract withdrawal,recurrent coefficients available,not biological persistence; fixed clamp,GO
+D352,Defer final lock,reporter and external benchmark unresolved,no original algorithm claim,GO

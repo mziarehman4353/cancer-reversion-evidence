@@ -1,0 +1,8 @@
+id,decision,evidence,alternative,assumption,limitation,verdict
+241,Accept M1A metadata integrity,11 manifest hashes and 96 GEO records,Reacquire metadata,Archive is derived from repository,No live repository replay,PASS metadata only
+242,Group V01 by candidate organoid identifier,Repeated model titles and IC50 labels,Treat sequencing records independently,Identifiers require source confirmation,Lane versus replicate unresolved,Conditional
+243,Preserve IC50 censoring,above40 metadata,Replace with 40,Units and assay linkage pending,Not reversion endpoint,Mandatory
+244,Use V02 within donor contrasts,Six complete three-condition sets,Unpaired comparisons,Donor titles accurate,No functional linkage yet,Conditional
+245,Restrict V04 perturbation inference,One shControl record,Balanced inference,Source design accurate,Control variance unavailable,Descriptive only
+246,Acquire processed expression first,Three supplementary gzip links,Download raw tar immediately,Processed files accessible,Scale and column mapping unknown,GO acquisition only
+247,Separate full and review exports,User cumulative protocol,Include all matrices in compact archive,Full archive stored locally,Next numerical stage may need matrices,Mandatory

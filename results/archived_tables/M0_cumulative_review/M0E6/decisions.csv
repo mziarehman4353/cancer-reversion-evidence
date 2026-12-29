@@ -1,0 +1,9 @@
+id,question,evidence,decision,limitation
+D215,Independent vectorized replay,3960 scores; maximum score error 6.996e-14,Accept numerical reproducibility,Original raw matrices absent
+D216,Small-group sensitivity,"176/195,21/195,0/195 positive",Retain descriptive context pattern,30-cell cutoff exploratory
+D217,Control variation,"30/220,174/220,219/220 exceed absolute control shift",Require control variability comparison,One control contrast per context; not null distribution
+D218,Enumerate allocations,7920 records; six allocations per context/configuration,Descriptive sensitivity only,Exchangeability unverified; no inferential p-values
+D219,Uncertainty scenarios,5544 bounds; no positive CACO2 bounds at radius fraction .10,Scenario stress only,Radius uncalibrated; additive model assumed
+D220,Pathway validation,No curated versioned pathway file available,Defer; no invented pathways,Requires independent source and mapping
+D221,Cumulative packaging,Available archives and code fingerprinted,Preserve original bytes and missingness,Historical ledger incomplete
+D222,M1 authorization,No independent biological validation or novel method,NO-GO,Empirical pathway conditional

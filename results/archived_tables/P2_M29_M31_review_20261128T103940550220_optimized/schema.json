@@ -1,0 +1,223 @@
+{
+  "shape": [
+    310385,
+    8563
+  ],
+  "obs_columns": [
+    "batch",
+    "gene",
+    "gene_id",
+    "transcript",
+    "gene_transcript",
+    "guide_id",
+    "percent_mito",
+    "UMI_count",
+    "z_gemgroup_UMI",
+    "core_scale_factor",
+    "core_adjusted_UMI_count",
+    "disease",
+    "cancer",
+    "cell_line",
+    "sex",
+    "age",
+    "perturbation",
+    "organism",
+    "perturbation_type",
+    "tissue_type",
+    "ncounts",
+    "ngenes",
+    "nperts",
+    "percent_ribo"
+  ],
+  "var_columns": [
+    "chr",
+    "start",
+    "end",
+    "class",
+    "strand",
+    "length",
+    "in_matrix",
+    "mean",
+    "std",
+    "cv",
+    "fano",
+    "ensembl_id",
+    "ncounts",
+    "ncells"
+  ],
+  "sha256": "412fd0df8c4ccea9f4db91cd88033c49200838b29d40945e48574be588b48789",
+  "source": "https://zenodo.org/records/7041849/files/ReplogleWeissman2022_K562_essential.h5ad",
+  "layers": [
+    null
+  ],
+  "obs_preview": {
+    "batch": {
+      "AAACCCAAGAAATCCA-27": "27",
+      "AAACCCAAGAACTTCC-31": "31",
+      "AAACCCAAGAAGCCAC-34": "34",
+      "AAACCCAAGAATAGTC-43": "43",
+      "AAACCCAAGACAGCGT-28": "28"
+    },
+    "gene": {
+      "AAACCCAAGAAATCCA-27": "NAF1",
+      "AAACCCAAGAACTTCC-31": "BUB1",
+      "AAACCCAAGAAGCCAC-34": "UBL5",
+      "AAACCCAAGAATAGTC-43": "C9orf16",
+      "AAACCCAAGACAGCGT-28": "TIMM9"
+    },
+    "gene_id": {
+      "AAACCCAAGAAATCCA-27": "ENSG00000145414",
+      "AAACCCAAGAACTTCC-31": "ENSG00000169679",
+      "AAACCCAAGAAGCCAC-34": "ENSG00000198258",
+      "AAACCCAAGAATAGTC-43": "ENSG00000171159",
+      "AAACCCAAGACAGCGT-28": "ENSG00000100575"
+    },
+    "transcript": {
+      "AAACCCAAGAAATCCA-27": "P1P2",
+      "AAACCCAAGAACTTCC-31": "P1P2",
+      "AAACCCAAGAAGCCAC-34": "P1P2",
+      "AAACCCAAGAATAGTC-43": "P1P2",
+      "AAACCCAAGACAGCGT-28": "P1P2"
+    },
+    "gene_transcript": {
+      "AAACCCAAGAAATCCA-27": "5449_NAF1_P1P2_ENSG00000145414",
+      "AAACCCAAGAACTTCC-31": "935_BUB1_P1P2_ENSG00000169679",
+      "AAACCCAAGAAGCCAC-34": "9534_UBL5_P1P2_ENSG00000198258",
+      "AAACCCAAGAATAGTC-43": "1131_C9orf16_P1P2_ENSG00000171159",
+      "AAACCCAAGACAGCGT-28": "8927_TIMM9_P1P2_ENSG00000100575"
+    },
+    "guide_id": {
+      "AAACCCAAGAAATCCA-27": "NAF1_+_164087918.23-P1P2|NAF1_-_164087674.23-P1P2",
+      "AAACCCAAGAACTTCC-31": "BUB1_-_111435363.23-P1P2|BUB1_-_111435372.23-P1P2",
+      "AAACCCAAGAAGCCAC-34": "UBL5_-_9938639.23-P1P2|UBL5_+_9938801.23-P1P2",
+      "AAACCCAAGAATAGTC-43": "C9orf16_+_130922603.23-P1P2|C9orf16_+_130922642.23-P1P2",
+      "AAACCCAAGACAGCGT-28": "TIMM9_-_58893843.23-P1P2|TIMM9_-_58893848.23-P1P2"
+    },
+    "percent_mito": {
+      "AAACCCAAGAAATCCA-27": "0.11208253",
+      "AAACCCAAGAACTTCC-31": "0.17989518",
+      "AAACCCAAGAAGCCAC-34": "0.10528749",
+      "AAACCCAAGAATAGTC-43": "0.09935855",
+      "AAACCCAAGACAGCGT-28": "0.13762341"
+    },
+    "UMI_count": {
+      "AAACCCAAGAAATCCA-27": "11438.0",
+      "AAACCCAAGAACTTCC-31": "5342.0",
+      "AAACCCAAGAAGCCAC-34": "17305.0",
+      "AAACCCAAGAATAGTC-43": "30244.0",
+      "AAACCCAAGACAGCGT-28": "8407.0"
+    },
+    "z_gemgroup_UMI": {
+      "AAACCCAAGAAATCCA-27": "0.013046864",
+      "AAACCCAAGAACTTCC-31": "-1.5222473",
+      "AAACCCAAGAAGCCAC-34": "0.38415727",
+      "AAACCCAAGAATAGTC-43": "3.721912",
+      "AAACCCAAGACAGCGT-28": "-0.9753715"
+    },
+    "core_scale_factor": {
+      "AAACCCAAGAAATCCA-27": "0.8132525",
+      "AAACCCAAGAACTTCC-31": "0.8441066",
+      "AAACCCAAGAAGCCAC-34": "1.0915369",
+      "AAACCCAAGAATAGTC-43": "0.9482775",
+      "AAACCCAAGACAGCGT-28": "0.86894244"
+    },
+    "core_adjusted_UMI_count": {
+      "AAACCCAAGAAATCCA-27": "14064.513",
+      "AAACCCAAGAACTTCC-31": "6328.5845",
+      "AAACCCAAGAAGCCAC-34": "15853.793",
+      "AAACCCAAGAATAGTC-43": "31893.62",
+      "AAACCCAAGACAGCGT-28": "9674.9795"
+    },
+    "disease": {
+      "AAACCCAAGAAATCCA-27": "chronic myeloid leukemia",
+      "AAACCCAAGAACTTCC-31": "chronic myeloid leukemia",
+      "AAACCCAAGAAGCCAC-34": "chronic myeloid leukemia",
+      "AAACCCAAGAATAGTC-43": "chronic myeloid leukemia",
+      "AAACCCAAGACAGCGT-28": "chronic myeloid leukemia"
+    },
+    "cancer": {
+      "AAACCCAAGAAATCCA-27": "True",
+      "AAACCCAAGAACTTCC-31": "True",
+      "AAACCCAAGAAGCCAC-34": "True",
+      "AAACCCAAGAATAGTC-43": "True",
+      "AAACCCAAGACAGCGT-28": "True"
+    },
+    "cell_line": {
+      "AAACCCAAGAAATCCA-27": "K562",
+      "AAACCCAAGAACTTCC-31": "K562",
+      "AAACCCAAGAAGCCAC-34": "K562",
+      "AAACCCAAGAATAGTC-43": "K562",
+      "AAACCCAAGACAGCGT-28": "K562"
+    },
+    "sex": {
+      "AAACCCAAGAAATCCA-27": "Female",
+      "AAACCCAAGAACTTCC-31": "Female",
+      "AAACCCAAGAAGCCAC-34": "Female",
+      "AAACCCAAGAATAGTC-43": "Female",
+      "AAACCCAAGACAGCGT-28": "Female"
+    },
+    "age": {
+      "AAACCCAAGAAATCCA-27": "53",
+      "AAACCCAAGAACTTCC-31": "53",
+      "AAACCCAAGAAGCCAC-34": "53",
+      "AAACCCAAGAATAGTC-43": "53",
+      "AAACCCAAGACAGCGT-28": "53"
+    },
+    "perturbation": {
+      "AAACCCAAGAAATCCA-27": "NAF1",
+      "AAACCCAAGAACTTCC-31": "BUB1",
+      "AAACCCAAGAAGCCAC-34": "UBL5",
+      "AAACCCAAGAATAGTC-43": "C9orf16",
+      "AAACCCAAGACAGCGT-28": "TIMM9"
+    },
+    "organism": {
+      "AAACCCAAGAAATCCA-27": "human",
+      "AAACCCAAGAACTTCC-31": "human",
+      "AAACCCAAGAAGCCAC-34": "human",
+      "AAACCCAAGAATAGTC-43": "human",
+      "AAACCCAAGACAGCGT-28": "human"
+    },
+    "perturbation_type": {
+      "AAACCCAAGAAATCCA-27": "CRISPR",
+      "AAACCCAAGAACTTCC-31": "CRISPR",
+      "AAACCCAAGAAGCCAC-34": "CRISPR",
+      "AAACCCAAGAATAGTC-43": "CRISPR",
+      "AAACCCAAGACAGCGT-28": "CRISPR"
+    },
+    "tissue_type": {
+      "AAACCCAAGAAATCCA-27": "cell_line",
+      "AAACCCAAGAACTTCC-31": "cell_line",
+      "AAACCCAAGAAGCCAC-34": "cell_line",
+      "AAACCCAAGAATAGTC-43": "cell_line",
+      "AAACCCAAGACAGCGT-28": "cell_line"
+    },
+    "ncounts": {
+      "AAACCCAAGAAATCCA-27": "11324.0",
+      "AAACCCAAGAACTTCC-31": "5257.0",
+      "AAACCCAAGAAGCCAC-34": "17135.0",
+      "AAACCCAAGAATAGTC-43": "29717.0",
+      "AAACCCAAGACAGCGT-28": "8261.0"
+    },
+    "ngenes": {
+      "AAACCCAAGAAATCCA-27": "3332",
+      "AAACCCAAGAACTTCC-31": "2192",
+      "AAACCCAAGAAGCCAC-34": "4002",
+      "AAACCCAAGAATAGTC-43": "5358",
+      "AAACCCAAGACAGCGT-28": "2944"
+    },
+    "nperts": {
+      "AAACCCAAGAAATCCA-27": "1",
+      "AAACCCAAGAACTTCC-31": "1",
+      "AAACCCAAGAAGCCAC-34": "1",
+      "AAACCCAAGAATAGTC-43": "1",
+      "AAACCCAAGACAGCGT-28": "1"
+    },
+    "percent_ribo": {
+      "AAACCCAAGAAATCCA-27": "0.22536206",
+      "AAACCCAAGAACTTCC-31": "0.12973179",
+      "AAACCCAAGAAGCCAC-34": "0.23682521",
+      "AAACCCAAGAATAGTC-43": "0.24682842",
+      "AAACCCAAGACAGCGT-28": "0.18339184"
+    }
+  }
+}

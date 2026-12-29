@@ -1,0 +1,11 @@
+# For exploratory historical notebooks and figure generation; exact historical environment is not asserted.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+Pillow
+anndata
+h5py
+requests
+nbformat

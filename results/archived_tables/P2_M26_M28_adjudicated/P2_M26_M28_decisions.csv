@@ -1,0 +1,6 @@
+id,verdict,evidence,rationale,alternative,limitations_assumptions,gate
+D358,PASS,4/4 manifest; 40 RMSE and 32 correlations replayed; 24 bootstrap comparisons,Accept derived evidence,Reject archive,Raw training not replayed,Derived audit only
+D359,ADOPT,Ridge mean RMSE 0.217288; direct mean Spearman 0.181902,Preserve accuracy-ranking divergence,Optimize RMSE alone,97 labels include controls; exploratory,No target prioritization claim
+D360,GO,Small reporter benchmark exhausted,Use external perturbation benchmark,Repeat reporter tuning,External cell line is not CRC,Method feasibility only
+D361,GO,Unseen perturbation needs identity-derived features,Compare gene baseline expression and coexpression features with regularized models,Use measured held-out response as input,Single cell line; target-level split,No biological reversion claim
+D362,BLOCK,No independent CRC functional validation,Defer original-method and manuscript lock,Declare superiority,Foundation models and BENEIN reproduction pending,Reopen after independent evidence

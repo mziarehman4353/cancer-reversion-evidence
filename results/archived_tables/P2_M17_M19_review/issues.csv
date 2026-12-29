@@ -1,0 +1,3 @@
+stage,error
+M17,"AssertionError(('SMARCA1_g1', 'SMARCA1', 109))"
+M19,ValueError('No recurrent regulator nodes; dynamics blocked')
